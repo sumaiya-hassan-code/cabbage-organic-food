@@ -1,4 +1,4 @@
 :HL["/cabbage-organic-food/_next/static/chunks/38ud1v7yz8x5w.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":64,"c":"$Q2"}]]
-0:{"b":"xxnrs5Q5H3CxKeNF2BHGj","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"WmH5VC2vTI7BDUX8JEf2d","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
