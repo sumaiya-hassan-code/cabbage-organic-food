@@ -64,11 +64,11 @@ const Header = () => {
             <div className="flex-1 max-w-2xl">
               <ul className="flex items-center justify-between gap-x-4">
                 <li><Link href="/" className="text-[17px] text-black font-bold hover:text-[#80B500] transition-all duration-300">Home</Link></li>
-                <li><Link href="/about" className="text-[17px] text-black font-bold hover:text-[#80B500] transition-all duration-300">About</Link></li>
-                <li><Link href="/shop" className="text-[17px] text-black font-bold hover:text-[#80B500] transition-all duration-300">Shop</Link></li>
-                <li><Link href="/pages" className="text-[17px] text-black font-bold hover:text-[#80B500] transition-all duration-300">Pages</Link></li>
-                <li><Link href="/blog" className="text-[17px] text-black font-bold hover:text-[#80B500] transition-all duration-300">Blog</Link></li>
-                <li><Link href="/contact" className="text-[17px] text-black font-bold hover:text-[#80B500] transition-all duration-300">Contact</Link></li>
+                <li><Link href="/" className="text-[17px] text-black font-bold hover:text-[#80B500] transition-all duration-300">About</Link></li>
+                <li><Link href="/" className="text-[17px] text-black font-bold hover:text-[#80B500] transition-all duration-300">Shop</Link></li>
+                <li><Link href="/" className="text-[17px] text-black font-bold hover:text-[#80B500] transition-all duration-300">Pages</Link></li>
+                <li><Link href="/" className="text-[17px] text-black font-bold hover:text-[#80B500] transition-all duration-300">Blog</Link></li>
+                <li><Link href="/" className="text-[17px] text-black font-bold hover:text-[#80B500] transition-all duration-300">Contact</Link></li>
               </ul>
             </div>
 
