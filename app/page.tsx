@@ -7,6 +7,7 @@ import ProductFacilities from "./(Layout)/ProductFacilities"
 import HerbalOilSection from "./(Layout)/HerbalOilSection"
 import TeamMember from "./(Layout)/TeamMember"
 import Video from "./(Layout)/Video"
+import Faqs from "./(Layout)/Faqs"
 
 
 
@@ -27,6 +28,7 @@ export default function Home() {
     <HerbalOilSection/>
     <TeamMember/>
     <Video/>
+    <Faqs/>
     </>
   );
 }

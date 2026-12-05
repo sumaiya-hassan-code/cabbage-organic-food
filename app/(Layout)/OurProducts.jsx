@@ -121,9 +121,9 @@ export const OurProducts = () => {
           {filteredProducts.map((product) => (
             <div
               key={product.id}
-              className="group bg-white transition-all duration-300 animate-fadeIn"
+              className="group bg-white transition-all duration-300 animate-fadeIn shadow-md"
             >
-              <div className="relative w-full h-[250px] bg-[#CCCCCC] flex items-center justify-center overflow-hidden">
+              <div className="relative h-[250px] bg-[#CCCCCC] flex items-center justify-center overflow-hidden">
                 {product.image && (
                   <Image
                     src={product.image}

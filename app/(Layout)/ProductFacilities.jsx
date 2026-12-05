@@ -71,7 +71,7 @@ export const ProductFacilities = () => {
             {leftFacilities.map((item) => (
               <div
                 key={item.id}
-                className="flex items-start gap-4 text-left group"
+                className="flex items-center gap-4 text-left group"
               >
                 {item.image && (
                     <Image
@@ -101,7 +101,7 @@ export const ProductFacilities = () => {
             {rightFacilities.map((item) => (
               <div
                 key={item.id}
-                className="flex items-start gap-4 text-left group"
+                className="flex items-center gap-4 text-left group"
               >
                 {item.image && (
                     <Image
