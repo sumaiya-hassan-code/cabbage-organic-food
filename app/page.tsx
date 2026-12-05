@@ -8,6 +8,8 @@ import HerbalOilSection from "./(Layout)/HerbalOilSection"
 import TeamMember from "./(Layout)/TeamMember"
 import Video from "./(Layout)/Video"
 import Faqs from "./(Layout)/Faqs"
+import Blog from "./(Layout)/Blog"
+
 
 
 
@@ -29,6 +31,7 @@ export default function Home() {
     <TeamMember/>
     <Video/>
     <Faqs/>
+    <Blog/>
     </>
   );
 }
