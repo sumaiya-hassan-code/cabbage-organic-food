@@ -14,7 +14,7 @@ const Faqs = () => {
                 <p className="text-gray-500 text-xs sm:text-sm">
                 A highly efficient slip-ring scanner for today's diagnostic requirements.</p>
             </div>
-            <div className="flex items-center justify-between gap-x-2 mt-10">
+            <div className=" grid lg:grid-cols-2 md:grid-cols-1 sm:grid-cols-1 mt-10">
                 <div className=""></div>
                 <div className="">
                     <Image

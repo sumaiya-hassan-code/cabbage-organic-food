@@ -1,8 +1,7 @@
-import React, { Children } from 'react'
 
 const Container = ({children,className}) => {
   return (
-    <div className={`mx-auto max-w-330 ${className}`}>
+    <div className={`mx-auto max-w-[1320px] ${className}`}>
         {children}
     </div>
   )

@@ -71,6 +71,7 @@ export const Bannar = () => {
                             width="1/2"
                             height="40px"
                             src={orange}
+                            alt='orange'
                             />
                         </div>
                     </div>

@@ -6,8 +6,8 @@ import { FaStar, FaShoppingCart, FaRegHeart, FaSearchPlus } from "react-icons/fa
 
 const ProductCard = ({ product }) => {
   return (
-    <div className="group border border-gray-200 rounded-md shadow-xl hover:border-[#80B500] transition-all duration-300 bg-white overflow-hidden">
-      <div className="relative w-full h-[231px] bg-[#E5E5E5] flex items-center justify-center overflow-hidden">
+    <div className="group border border-gray-200 rounded-md shadow-xl p-2 hover:border-[#80B500] transition-all duration-300 bg-white overflow-hidden">
+      <div className="relative w-full h-[231px] bg-[#E5E5E5] flex items-center justify-center rounded-md overflow-hidden">
         {product.image && (
           <Image
             src={product.image}
