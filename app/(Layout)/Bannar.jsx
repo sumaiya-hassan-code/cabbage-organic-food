@@ -9,18 +9,14 @@ import bannar3 from "../../public/slider.png";
 import orange from "../../public/orange.png";
 import mod from "../../public/mod.png";
 import ca from "../../public/ca.png";
-
-
-
-
-
 import { Swiper, SwiperSlide } from 'swiper/react';
 import { Autoplay, Pagination, Navigation } from 'swiper/modules';
-
 import 'swiper/css';
 import 'swiper/css/pagination';
 import 'swiper/css/navigation';
 import { FaChevronCircleRight } from "react-icons/fa";
+
+
 export const Bannar = () => {
   const slides = [
     { id: 1, img: bannar1, alt: 'bannar 1' },
@@ -87,6 +83,7 @@ export const Bannar = () => {
                             width="1/2"
                             height="40px"
                             src={mod}
+                            alt='mod'
                             />
                         </div>
                     </div>

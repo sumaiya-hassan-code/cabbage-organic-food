@@ -1,6 +1,5 @@
 import React from 'react'
 import footer from "../../public/footer.png"
-import Group from "../../public/Group 15653.png"
 import logo from "../../public/logo2.png"
 import Group1 from "../../public/Group 15657.png"
 import Container from './Container'
@@ -18,16 +17,11 @@ const Footer = () => {
   return (
     <div className='relative'>
       <Container>
-        <div className="relative">
+        <div className="">
           <Image
         src={footer}
         alt='footer'
-        className='relative'
-        />
-        <Image
-        src={Group}
-        alt='Group'
-        className=' absolute left-1/2 -translate-1/2 w-5/6 top-0'
+        className=''
         />
         </div>
         <div className="absolute top-35 left-10 right-10">

@@ -6,6 +6,7 @@ import { AiOutlineMail } from "react-icons/ai";
 import { FaRegHeart, FaShoppingCart } from "react-icons/fa";
 import { IoMdContact } from "react-icons/io";
 import logo from "../../public/logo.png";
+import CustomLink from "../(Componant)/CustomLink";
 
 const Header = () => {
   return (
@@ -57,18 +58,18 @@ const Header = () => {
           <div className="flex items-center justify-between gap-x-4">
             <div className="shrink-0">
               <Link href="/">
-                <Image src={logo} alt="logo" />
+                <Image src={logo} alt="logo" loading="eager"/>
               </Link>
             </div>
 
             <div className="flex-1 max-w-2xl">
               <ul className="flex items-center justify-between gap-x-4">
-                <li><Link href="/" className="text-[17px] text-black font-bold hover:text-[#80B500] transition-all duration-300">Home</Link></li>
-                <li><Link href="/" className="text-[17px] text-black font-bold hover:text-[#80B500] transition-all duration-300">About</Link></li>
-                <li><Link href="/" className="text-[17px] text-black font-bold hover:text-[#80B500] transition-all duration-300">Shop</Link></li>
-                <li><Link href="/" className="text-[17px] text-black font-bold hover:text-[#80B500] transition-all duration-300">Pages</Link></li>
-                <li><Link href="/" className="text-[17px] text-black font-bold hover:text-[#80B500] transition-all duration-300">Blog</Link></li>
-                <li><Link href="/" className="text-[17px] text-black font-bold hover:text-[#80B500] transition-all duration-300">Contact</Link></li>
+                <li><CustomLink href="/" className="text-[17px] font-bold hover:text-[#80B500] transition-all duration-300">Home</CustomLink></li>
+                <li><CustomLink href="/About" className="text-[17px] font-bold hover:text-[#80B500] transition-all duration-300">About</CustomLink></li>
+                <li><CustomLink href="/Shop" className="text-[17px] font-bold hover:text-[#80B500] transition-all duration-300">Shop</CustomLink></li>
+                <li><CustomLink href="/Page1" className="text-[17px]  font-bold hover:text-[#80B500] transition-all duration-300">Pages</CustomLink></li>
+                <li><CustomLink href="/Blog" className="text-[17px] font-bold hover:text-[#80B500] transition-all duration-300">Blog</CustomLink></li>
+                <li><CustomLink href="/Contact" className="text-[17px] font-bold hover:text-[#80B500] transition-all duration-300">Contact</CustomLink></li>
               </ul>
             </div>
 

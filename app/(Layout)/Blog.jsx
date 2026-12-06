@@ -4,6 +4,7 @@ import Image from 'next/image'
 import { FaRegEye } from "react-icons/fa";
 import { FaCalendarAlt } from "react-icons/fa";
 import { IoIosArrowDroprightCircle } from "react-icons/io";
+import Group from "../../public/Group 15653.png"
 
 
 
@@ -37,7 +38,7 @@ const blogs=[
 
 const blog = () => {
   return (
-    <div className='pb-20'>
+    <div className='pb-30 relative'>
         <Container>
             <div className="flex flex-col items-center text-center mt-20 mb-20">
                 <h2 className="text-3xl sm:text-4xl font-bold text-[#222222] mb-2">Leatest Blog</h2>
@@ -68,6 +69,11 @@ const blog = () => {
                 </div>
               ))}
             </div>
+            <Image
+            src={Group}
+            alt='Group'
+            className=' absolute max-auto -bottom-20 z-100'
+            />
         </Container>
     </div>
   )
