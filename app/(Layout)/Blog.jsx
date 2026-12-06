@@ -61,9 +61,9 @@ const blog = () => {
                       <span className='text-[#80B500]'>|</span>
                       <div className="text-[#647589] flex items-center gap-x-2 text-md"><FaCalendarAlt className="text-[#80B500]"/>{item.date}</div>
                     </div>
-                    <p className='lg:text-[20px] sm:text-xl font-bold text-[#232323]'>{item.title}</p>
+                    <p className='lg:text-[20px] sm:text-xl font-bold text-[#232323] hover:underline underline-offset-4 transition-all duration-300'>{item.title}</p>
                     <p className='text-[#647589] lg:text-[13.5px] sm:text-sm'>{item.caption}</p>
-                    <div className='lg:text-[16px] sm:text-sm font-bold text-[#232323] flex items-center gap-x-2'>Read More<IoIosArrowDroprightCircle/></div>
+                    <div className='lg:text-[16px] sm:text-sm font-bold text-[#232323] flex items-center gap-x-2 hover:text-[#80B500] transition-all duration-300'>Read More<IoIosArrowDroprightCircle/></div>
                   </div>
                 </div>
               ))}
