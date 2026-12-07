@@ -56,15 +56,15 @@ export const TeamMember = () => {
                 <div
                   className={`absolute inset-0 rounded-full border-2 transition-all duration-500 ${
                     member.featured
-                      ? "border-[#80B500] scale-105 rotate-12"
-                      : "border-transparent group-hover:border-[#80B500] group-hover:scale-105 group-hover:rotate-12"
+                      ? "border-[#80B500] scale-105 rotate-150"
+                      : "border-transparent group-hover:border-[#80B500] group-hover:scale-105 group-hover:rotate-150"
                   }`}
                 />
                 <div
                   className={`absolute -inset-1.5 rounded-full border border-t-[#80B500] border-r-transparent border-b-[#80B500] border-l-transparent transition-all duration-500 ${
                     member.featured
-                      ? "opacity-100 -rotate-45"
-                      : "opacity-0 group-hover:opacity-100 group-hover:-rotate-45"
+                      ? "opacity-100 -rotate-120"
+                      : "opacity-0 group-hover:opacity-100 group-hover:-rotate-120"
                   }`}
                 />
 

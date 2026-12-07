@@ -42,7 +42,7 @@ const blog = () => {
             <div className="flex flex-col items-center text-center mt-20 mb-20">
                 <h2 className="text-3xl sm:text-4xl font-bold text-[#222222] mb-2">Latest Blog</h2>
                 <p className="text-gray-500 text-xs sm:text-sm">
-                A highly efficient slip-ring scanner for today's diagnostic requirements.</p>
+                A highly efficient slip-ring scanner for today&apos;s diagnostic requirements.</p>
             </div>
             <div className="grid lg:grid-cols-3 md:grid-cols-2 sm:grid-cols-1 m-auto place-items-center max-w-5xl gap-x-30">
               {blogs.map((item) => (
