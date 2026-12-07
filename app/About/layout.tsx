@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Cabbage/About",
-  description: "cabbage-organic-food",
+  description: "cabbage-organic-food/About",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

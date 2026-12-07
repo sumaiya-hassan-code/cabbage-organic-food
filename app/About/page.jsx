@@ -1,7 +1,17 @@
+import { Banner } from "./(layout)/Banner"
+import TeamMember from "../(Layout)/TeamMember"
+import Blog from "../About/(layout)/Blogs"
+import { Companylogo } from "../(Componant)/Companylogo"
+
 
 const About = () => {
 return (
-    <div>About</div>
+    <>
+    <Banner/>
+    <TeamMember/>
+    <Blog/>
+    <Companylogo/>
+    </>
 )
 }
 
