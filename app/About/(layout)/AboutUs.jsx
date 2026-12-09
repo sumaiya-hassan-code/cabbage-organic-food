@@ -33,11 +33,9 @@ export const AboutUs = () => {
 
             {/* Right Two Image Placeholders */}
             <div className="grid grid-cols-2 gap-4 sm:gap-6 items-start">
-              <div className="h-64 sm:h-80 bg-[#E5E7EB] rounded-sm overflow-hidden relative mt-6">
-                {/* <Image src={img1} alt="Organic farm" fill className="object-cover" /> */}
+              <div className="h-64 sm:h-80 bg-[#E5E7EB] rounded-sm overflow-hidden relative">
               </div>
-              <div className="h-64 sm:h-80 bg-[#D1D5DB] rounded-sm overflow-hidden relative">
-                {/* <Image src={img2} alt="Fresh produce" fill className="object-cover" /> */}
+              <div className="h-64 sm:h-80 bg-[#D1D5DB] rounded-sm overflow-hidden relative mt-6">
               </div>
             </div>
           </div>
