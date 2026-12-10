@@ -1,23 +1,24 @@
 2:"$Sreact.fragment"
-3:"/cabbage-organic-food/_next/static/chunks/2uusop46reve9.js"
-4:I[39756,["$3"],"default"]
-5:I[37457,["$3"],"default"]
-9:I[5500,["$3"],"Image"]
-a:I[97367,["$3"],"OutletBoundary"]
-b:"$Sreact.suspense"
-e:"ViewportBoundary"
-f:I[97367,["$3"],"$e"]
-10:"MetadataBoundary"
-11:I[97367,["$3"],"$10"]
-12:I[27201,["$3"],"IconMark"]
-7:X
-8:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"bg-[#F2F2F3] p-40 relative","children":["$","div",null,{"className":"w-full mx-auto max-w-[1320px] undefined","children":[["$","h3",null,{"className":"text-[55px] font-bold text-black","children":"Blog Page"}],["$","p",null,{"className":"text-[18px] text-black gap-x-2","children":"Home > Blog"}],["$","$L9",null,{"src":{"src":"/cabbage-organic-food/_next/static/media/Cinnamon.1t1tmkcfai66l.png","width":108,"height":111,"blurWidth":8,"blurHeight":8,"blurDataURL":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAA7klEQVR42mWOT4sBYRzHZ+ysWVt2N8+zmH3anVlb2yabtU05EJN/w5RwUzhJHCjFhVIzSjk6eSHOTlxcOCh5CcoLkNM8ZhSFT7/bp9/3+yWIKz6A6bcVZydJF+iZaQqeBakdB03utvg+7UuMKkeYnZc1l46SujMYneg53EmgRVe0q23BjsteOGee7j0EZSCNvAMUGynPRsn8YFn6xFUfXDsA7ddTifQfUHpJtG1GWSwXgrguuVZf8EEgSb1VY5jl9oP0G+6KVrUicMtvZAkdP0/k/i1jJWZVawHbTBvJX0gdp+2xnOdfR+iFdt9IjQNsRDMj5PE6aAAAAABJRU5ErkJggg=="},"alt":"cinnamon","className":" absolute bottom-0 left-0"}]]}]}],null,["$","$La",null,{"children":["$","$b",null,{"name":"Next.MetadataOutlet","children":"$@c"}]}]]}],"p":"$@d","v":null,"s":"$7"}}]]
-1:[["children",{"s":"Blog","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","html",null,{"lang":"en","className":"T19VSG_variable _8Li5zG_variable h-full antialiased","children":["$","body",null,{"className":"min-h-full flex flex-col","children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]}]}]]}],"p":"$@6","v":null,"s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$Lf",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L11",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Cabbage/Blog"}],["$","meta","1",{"name":"description","content":"cabbage-organic-food/Blog"}],["$","link","2",{"rel":"icon","href":"/cabbage-organic-food/favicon.ico?favicon.1ak722nwci0nz.ico","sizes":"28x33","type":"image/x-icon"}],["$","$L12","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@13","v":null,"s":"$7"}},"u":"$@14","b":"_rX7gP7M1yexBtObxwie7"}
-c:null
-14:true
-7:300
-7:C
-6:"$undefined"
-13:"$undefined"
-d:"$undefined"
+3:"/cabbage-organic-food/_next/static/chunks/2okt3trxdqlta.js"
+4:"/cabbage-organic-food/_next/static/chunks/0ueg0h4abxu4o.js"
+5:I[39756,["$3","$4"],"default"]
+6:I[37457,["$3","$4"],"default"]
+a:I[5500,["$3","$4"],"Image"]
+b:I[97367,["$3","$4"],"OutletBoundary"]
+c:"$Sreact.suspense"
+f:"ViewportBoundary"
+10:I[97367,["$3","$4"],"$f"]
+11:"MetadataBoundary"
+12:I[97367,["$3","$4"],"$11"]
+13:I[27201,["$3","$4"],"IconMark"]
+8:X
+9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"bg-[#F2F2F3] p-40 relative","children":["$","div",null,{"className":"w-full mx-auto max-w-[1320px] undefined","children":[["$","h3",null,{"className":"text-[55px] font-bold text-black","children":"Blog Page"}],["$","p",null,{"className":"text-[18px] text-black gap-x-2","children":"Home > Blog"}],["$","$La",null,{"src":{"src":"/cabbage-organic-food/_next/static/media/Cinnamon.1t1tmkcfai66l.png","width":108,"height":111,"blurWidth":8,"blurHeight":8,"blurDataURL":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAA7klEQVR42mWOT4sBYRzHZ+ysWVt2N8+zmH3anVlb2yabtU05EJN/w5RwUzhJHCjFhVIzSjk6eSHOTlxcOCh5CcoLkNM8ZhSFT7/bp9/3+yWIKz6A6bcVZydJF+iZaQqeBakdB03utvg+7UuMKkeYnZc1l46SujMYneg53EmgRVe0q23BjsteOGee7j0EZSCNvAMUGynPRsn8YFn6xFUfXDsA7ddTifQfUHpJtG1GWSwXgrguuVZf8EEgSb1VY5jl9oP0G+6KVrUicMtvZAkdP0/k/i1jJWZVawHbTBvJX0gdp+2xnOdfR+iFdt9IjQNsRDMj5PE6aAAAAABJRU5ErkJggg=="},"alt":"cinnamon","className":" absolute bottom-0 left-0"}]]}]}],null,["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]]}],"p":"$@e","v":null,"s":"$8"}}]]
+1:[["children",{"s":"Blog","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","html",null,{"lang":"en","className":"T19VSG_variable _8Li5zG_variable h-full antialiased","children":["$","body",null,{"className":"min-h-full flex flex-col","children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L10",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L12",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Cabbage/Blog"}],["$","meta","1",{"name":"description","content":"cabbage-organic-food/Blog"}],["$","link","2",{"rel":"icon","href":"/cabbage-organic-food/favicon.ico?favicon.1ak722nwci0nz.ico","sizes":"28x33","type":"image/x-icon"}],["$","$L13","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@14","v":null,"s":"$8"}},"u":"$@15","b":"QcnKASSP13xPSZP7YgEJM"}
+d:null
+15:true
+8:300
+8:C
+7:"$undefined"
+14:"$undefined"
+e:"$undefined"
