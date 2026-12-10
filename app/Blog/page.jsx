@@ -1,8 +1,11 @@
 import React from 'react'
+import { Banner } from './(layout)/Banner'
 
 const Blog = () => {
   return (
-    <div>Blog</div>
+    <>
+    <Banner/>
+    </>
   )
 }
 

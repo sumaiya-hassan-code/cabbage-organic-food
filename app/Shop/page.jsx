@@ -1,8 +1,12 @@
 import React from 'react'
-
+import { Banner } from './(layout)/Banner'
+import ShopSection from './(layout)/Shopsection'
 const Shop = () => {
   return (
-    <div>Shop</div>
+  <>
+  <Banner/>
+  <ShopSection/>
+  </>
   )
 }
 
