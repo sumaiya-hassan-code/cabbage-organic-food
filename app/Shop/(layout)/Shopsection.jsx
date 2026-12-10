@@ -3,6 +3,7 @@ import React, { useMemo, useState } from "react";
 import Image from "next/image";
 import Container from "../../(Componant)/Container";
 import Link from "next/link";
+import { useCart } from "../../(Componant)/CartContext";
 
 import {
   FaStar,
@@ -95,6 +96,9 @@ const ShopSection = () => {
     return filteredAndSortedProducts.slice(0, perPage);
   }, [filteredAndSortedProducts, perPage]);
 
+
+  const { addToCart, lastAddedTitle } = useCart();
+
   return (
     <div className="w-full bg-white">
       {/* 2. Shop Toolbar & Product Grid */}
@@ -160,7 +164,7 @@ const ShopSection = () => {
                   <FaThLarge className="text-xs" />
                 </button>
                 <Link href="/Shoplistsection"
-                 type="button"
+                  type="button"
                   aria-label="List View"
                   className="w-8 h-8 flex items-center justify-center rounded-xs transition-colors cursor-pointer">
                   <FaBars className="text-xs" />
@@ -235,14 +239,14 @@ const ShopSection = () => {
                   <div className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 z-20 flex items-center gap-2">
                     <button
                       type="button"
-                      aria-label={`Add ${item.title} to cart`}
+                      onClick={() => addToCart(item)}
+                      aria-label={`Add ${item.title} to wishlist`}
                       className="w-8 h-8 rounded-full bg-[#80B500] text-white flex items-center justify-center text-xs shadow-sm hover:bg-[#0A472E] transition-colors cursor-pointer"
                     >
                       <FaShoppingCart />
                     </button>
                     <button
                       type="button"
-                      aria-label={`Add ${item.title} to wishlist`}
                       className="w-8 h-8 rounded-full bg-white text-[#222222] flex items-center justify-center text-xs shadow-sm hover:bg-[#80B500] hover:text-white transition-colors cursor-pointer"
                     >
                       <FaRegHeart />

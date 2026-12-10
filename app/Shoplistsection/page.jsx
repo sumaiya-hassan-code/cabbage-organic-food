@@ -4,6 +4,8 @@ import Link from "next/link";
 import Image from "next/image";
 import Container from "../(Componant)/Container";
 import cinnamon from"../../public/Cinnamon.png"
+import { useCart } from "../(Componant)/CartContext";
+
 
 import {
   FaStar,
@@ -245,6 +247,10 @@ const ShopListSection = () => {
     setSearchQuery("");
     setCurrentPage(1);
   };
+
+
+  const { addToCart, lastAddedTitle } = useCart();
+
 
   return (
     <>
@@ -530,6 +536,7 @@ const ShopListSection = () => {
                       <div className="flex items-center gap-2.5 mt-4 pt-3 border-t border-gray-100">
                         <button
                           type="button"
+                          onClick={() => addToCart(item)}
                           aria-label={`Add ${item.title} to cart`}
                           className="inline-flex items-center gap-1.5 bg-[#80B500] hover:bg-[#0A472E] text-white text-xs font-semibold px-3.5 py-2 rounded-xs transition-colors cursor-pointer"
                         >

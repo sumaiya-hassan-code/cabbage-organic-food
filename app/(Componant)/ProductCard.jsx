@@ -3,8 +3,11 @@
 import React from "react";
 import Image from "next/image";
 import { FaStar, FaShoppingCart, FaRegHeart, FaSearchPlus } from "react-icons/fa";
-
+import { useCart } from "./CartContext";
 const ProductCard = ({ product }) => {
+
+  const {addToCart,lastAddedTitle} = useCart();
+
   return (
     <div className="group border border-gray-200 rounded-md shadow-xl p-2 hover:border-[#80B500] transition-all duration-300 bg-white overflow-hidden">
       <div className="relative w-full h-[231px] bg-[#E5E5E5] flex items-center justify-center rounded-md overflow-hidden">
@@ -19,6 +22,7 @@ const ProductCard = ({ product }) => {
 
         <div className="absolute inset-0 bg-white/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center gap-3">
           <button
+          onClick={() => addToCart(product)}
             title="Add to Cart"
             className="w-10 h-10 rounded-full bg-white text-[#80B500] hover:bg-[#80B500] hover:text-white flex items-center justify-center shadow-md transition-colors duration-300 cursor-pointer"
           >

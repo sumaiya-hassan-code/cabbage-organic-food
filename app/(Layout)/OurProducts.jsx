@@ -4,7 +4,7 @@ import React, { useState } from "react";
 import Image from "next/image";
 import Container from "../(Componant)/Container";
 import { FaShoppingCart, FaRegHeart, FaSearchPlus } from "react-icons/fa";
-
+import { useCart } from "../(Componant)/CartContext";
 
 
 const categories = [
@@ -89,6 +89,9 @@ export const OurProducts = () => {
     product.categories.includes(activeTab)
   );
 
+
+  const { addToCart, lastAddedTitle } = useCart();
+
   return (
     <section className="py-16 bg-white">
       <Container>
@@ -135,7 +138,8 @@ export const OurProducts = () => {
 
                 <div className="absolute inset-0 bg-black/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center gap-3">
                   <button
-                    title="Add to Cart"
+                    onClick={() => addToCart(product)}
+                    aria-label={`Add ${product.title} to cart`}
                     className="w-9 h-9 rounded-full bg-white text-[#80B500] hover:bg-[#80B500] hover:text-white flex items-center justify-center shadow-md transition-colors duration-300 cursor-pointer"
                   >
                     <FaShoppingCart size={14} />

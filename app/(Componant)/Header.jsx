@@ -1,3 +1,5 @@
+"use client";
+
 import Link from "next/link";
 import Image from "next/image";
 import Container from "../(Componant)/Container";
@@ -7,8 +9,12 @@ import { FaRegHeart, FaShoppingCart } from "react-icons/fa";
 import { IoMdContact } from "react-icons/io";
 import logo from "../../public/logo.png";
 import CustomLink from "../(Componant)/CustomLink";
+import { useCart } from "./CartContext";
 
 const Header = () => {
+
+  const { totalItems } = useCart();
+
   return (
     <>
     <header className="w-full  bg-[#0A472E] ">
@@ -94,13 +100,20 @@ const Header = () => {
                 >
                   <IoMdContact />
                 </Link>
-                <button
-                  type="button"
+                <div className="relative">
+                  <Link
+                  href={"/Cart"}
                   aria-label="Shopping Cart"
                   className="h-8 w-8 rounded-full bg-[#80B500]/20 text-[#80B500] flex items-center justify-center hover:bg-[#80B500] hover:text-white transition-colors duration-300"
                 >
                   <FaShoppingCart />
-                </button>
+                  {totalItems > 0 && (
+                  <span className="absolute -top-1.5 -right-1.5 min-w-4 h-4 px-1 rounded-full bg-[#80B500] text-white text-[10px] font-bold flex items-center justify-center">
+                      {totalItems}
+                  </span>
+                  )}
+                </Link>
+                </div>
               </div>
 
               <button
