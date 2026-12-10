@@ -1,7 +1,7 @@
 :HL["/cabbage-organic-food/_next/static/chunks/361w87mea3yxc.css","style"]
-:HL["/cabbage-organic-food/_next/static/chunks/1m3-4v2ho0rkb.css","style"]
+:HL["/cabbage-organic-food/_next/static/chunks/3b9mqw70w8pnw.css","style"]
 :HL["/cabbage-organic-food/_next/static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/cabbage-organic-food/_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"Page1","h":64,"c":"$Q2"}]]
-0:{"b":"Qx9q79bCVboQn09SxcsIh","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"_rX7gP7M1yexBtObxwie7","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
