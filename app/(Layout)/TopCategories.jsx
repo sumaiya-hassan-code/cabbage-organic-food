@@ -90,6 +90,7 @@ export const TopCategories = () => {
                     {cat.image && (
                         <Image
                         src={cat.image}
+                        alt="cat"
                         />
                     )}
 

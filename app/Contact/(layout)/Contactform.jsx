@@ -24,7 +24,7 @@ export const Contactform = () => {
     setSubmitted(true);}
 
   return (
-    <div className='bg-white p-10'>
+    <div className='bg-white p-20'>
         <Container>
             <div className="bg-white rounded-md shadow-2xl p-10 grid lg:grid-cols-2 md:grid-cols-1 sm:grid-cols-1">
                 <div className="">
@@ -80,7 +80,7 @@ export const Contactform = () => {
                         <IoMdContact className=' absolute left-50 top-3 h-7 w-7 group-hover:text-[#80B500] transition-all duration-300 '/>
                         </div>
                         <div className=" group relative w-2/4">
-                        <input type="text"
+                        <input type="e-mail"
                         placeholder='Mail Address'
                         className='bg-[#F5F5F7] text-[16px] p-4 outline-none group-hover:border-[#80B500] focus:ring-1 focus:ring-[#80B500]'
                         />
@@ -94,12 +94,9 @@ export const Contactform = () => {
                         <FaPhoneAlt className=' absolute left-50 top-3 h-7 w-7 group-hover:text-[#80B500] transition-all duration-300 '/>
                         </div>
                         </div>
-                        <div
-      onSubmit={handleSubmit}
-      className="w-full bg-white p-6 sm:p-8 flex flex-col items-start gap-5"
-    >
-      {/* 1. Choose Product Dropdown */}
-      <div className="relative w-full">
+                        <div onSubmit={handleSubmit} className="w-full bg-white flex flex-col items-start mt-10 gap-5">
+                                {/* 1. Choose Product Dropdown */}
+                                <div className="relative w-full">
         <select
           value={selectedProduct}
           onChange={(e) => {
@@ -119,10 +116,10 @@ export const Contactform = () => {
         </select>
 
         <FaChevronDown className="w-3.5 h-3.5 text-[#222222] absolute right-5 top-1/2 -translate-y-1/2 pointer-events-none" />
-      </div>
+                                </div>
 
-      {/* 2. Enter Message Textarea with Top-Right Icon */}
-      <div className="relative w-full">
+                                {/* 2. Enter Message Textarea with Top-Right Icon */}
+                                <div className="relative w-full">
         <textarea
           rows={6}
           value={message}
@@ -135,22 +132,22 @@ export const Contactform = () => {
         />
 
         <FaCommentDots className="w-4 h-4 text-[#222222] absolute right-5 top-5 pointer-events-none" />
-      </div>
+                                </div>
 
-      {/* 3. Submit Request Button */}
-      <button
+                                {/* 3. Submit Request Button */}
+                                <button
         type="submit"
         className="inline-flex items-center gap-2 bg-[#80B500] hover:bg-[#0A472E] text-white text-sm font-medium px-6 py-3.5 rounded-xs transition-colors duration-300 cursor-pointer"
       >
         <span>Submit Request</span>
         <FaArrowRight className="w-3.5 h-3.5" />
-      </button>
+                                </button>
 
-      {submitted && (
+                                {submitted && (
         <p className="text-xs sm:text-sm font-medium text-[#80B500]">
           Your request for &ldquo;{selectedProduct}&rdquo; has been submitted.
         </p>
-      )}
+                                )}
                         </div>
                     </form>
                 </div>

@@ -99,6 +99,7 @@ export const Bannar = () => {
                             width="1/2"
                             height="40px"
                             src={ca}
+                            alt='ca'
                             />
                         </div>
                     </div>

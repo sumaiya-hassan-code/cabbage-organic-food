@@ -2,6 +2,8 @@
 import React, { useMemo, useState } from "react";
 import Image from "next/image";
 import Container from "../../(Componant)/Container";
+import Link from "next/link";
+
 import {
   FaStar,
   FaSearch,
@@ -157,19 +159,14 @@ const ShopSection = () => {
                 >
                   <FaThLarge className="text-xs" />
                 </button>
-                <button
-                  type="button"
-                  onClick={() => setViewMode("list")}
+                <Link href="/Shoplistsection"
+                 type="button"
                   aria-label="List View"
-                  className={`w-8 h-8 flex items-center justify-center rounded-xs transition-colors cursor-pointer ${
-                    viewMode === "list"
-                      ? "bg-[#222222] text-white"
-                      : "border border-gray-200 text-[#647589] hover:text-[#80B500]"
-                  }`}
-                >
+                  className="w-8 h-8 flex items-center justify-center rounded-xs transition-colors cursor-pointer">
                   <FaBars className="text-xs" />
-                </button>
+                </Link>
               </div>
+                
 
               {/* Search Input */}
               <div className="flex items-center border border-gray-200 rounded-xs overflow-hidden">

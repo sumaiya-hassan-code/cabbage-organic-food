@@ -86,13 +86,14 @@ const Header = () => {
                 >
                   <FaRegHeart />
                 </button>
-                <button
+
+                <Link href={"/Login"}
                   type="button"
                   aria-label="Account"
                   className="h-8 w-8 rounded-full bg-[#80B500]/20 text-[#80B500] flex items-center justify-center hover:bg-[#80B500] hover:text-white transition-colors duration-300"
                 >
                   <IoMdContact />
-                </button>
+                </Link>
                 <button
                   type="button"
                   aria-label="Shopping Cart"
