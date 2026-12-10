@@ -1,7 +1,7 @@
 
 const Container = ({children,className}) => {
   return (
-    <div className={`mx-auto max-w-[1320px] ${className}`}>
+    <div className={`w-full mx-auto max-w-[1320px] ${className}`}>
         {children}
     </div>
   )

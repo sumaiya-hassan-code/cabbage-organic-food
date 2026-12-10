@@ -5,6 +5,8 @@ const Video = () => {
     <div>
         <Image
         src={video}
+        alt="video"
+        className="w-full"
         />
     </div>
   )

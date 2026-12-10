@@ -4,6 +4,9 @@ import Blog from "../About/(layout)/Blogs"
 import { Companylogo } from "../(Componant)/Companylogo"
 import Video from "./(layout)/Video"
 import { AboutUs } from "./(layout)/AboutUs"
+import  Client  from "./(layout)/Client"
+
+
 
 
 const About = () => {
@@ -13,6 +16,7 @@ return (
     <AboutUs/>
     <Video/>
     <TeamMember/>
+    <Client/>
     <Blog/>
     <Companylogo/>
     </>

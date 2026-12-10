@@ -10,10 +10,11 @@ import CustomLink from "../(Componant)/CustomLink";
 
 const Header = () => {
   return (
-    <header className="w-full">
+    <>
+    <header className="w-full  bg-[#0A472E] ">
       <Container>
         {/* Top Announcement Bar */}
-        <div className="flex bg-[#0A472E] items-center justify-between py-5 px-6">
+        <div className="flex items-center justify-between py-5 px-6">
           <div className="flex items-center gap-x-2">
             <div className="flex items-center gap-x-2">
               <CiLocationOn className="text-[#80B500]" />
@@ -52,9 +53,12 @@ const Header = () => {
             </div>
           </div>
         </div>
+      </Container>
+    </header>
 
-        {/* Main Navigation Bar */}
-        <nav className="bg-white py-8 px-6">
+    {/* Main Navigation Bar */}
+        <Container>
+          <nav className="bg-white py-8 px-6">
           <div className="flex items-center justify-between gap-x-4">
             <div className="shrink-0">
               <Link href="/">
@@ -107,8 +111,9 @@ const Header = () => {
             </div>
           </div>
         </nav>
-      </Container>
-    </header>
+        </Container>
+    </>
+    
   );
 };
 
