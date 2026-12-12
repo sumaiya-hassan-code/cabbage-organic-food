@@ -4,4 +4,4 @@
 :HL["/cabbage-organic-food/_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"Checkout","h":64,"c":"$Q2"}]]
-0:{"b":"A4ELDdXaj-6jhtbP8_Ii3","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"c3elYBVNao5ps5zOSBBtL","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
