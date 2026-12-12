@@ -5,6 +5,9 @@ import Link from "next/link";
 import Image from "next/image";
 import Container from "../(Componant)/Container";
 import Cinnamon from "../../public/Cinnamon.png"
+import company_logo from "../../public/company_logo.png"
+
+
 const Checkout = () => {
 
     const { cartItems, totalPrice } = useCart();
@@ -271,6 +274,10 @@ const Checkout = () => {
             </button>
           </div>
         </div>
+        <Image
+        src={company_logo}
+        alt="company_logo"
+        />
       </Container>
     </section>
     </>
