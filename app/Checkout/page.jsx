@@ -10,7 +10,7 @@ import company_logo from "../../public/company_logo.png"
 
 const Checkout = () => {
 
-    const { cartItems, totalPrice } = useCart();
+  const { cartItems, totalPrice } = useCart();
 
   const [contact, setContact] = useState("");
   const [firstName, setFirstName] = useState("");
@@ -274,11 +274,11 @@ const Checkout = () => {
             </button>
           </div>
         </div>
-        <Image
+      </Container>
+      <Image
         src={company_logo}
         alt="company_logo"
         />
-      </Container>
     </section>
     </>
   )

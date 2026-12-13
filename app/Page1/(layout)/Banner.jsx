@@ -7,8 +7,8 @@ export const Banner = () => {
   return (
     <div className='bg-[#F2F2F3] p-40 relative'>
         <Container>
-          <h3 className='text-[55px] font-bold text-black'>Shop</h3>
-          <p className='text-[18px] text-black gap-x-2'>Home &gt; Shop</p>
+          <h3 className='text-[55px] font-bold text-black'>Page</h3>
+          <p className='text-[18px] text-black gap-x-2'>Home &gt; Page</p>
           <Image
           src={cinnamon}
           alt='cinnamon'
