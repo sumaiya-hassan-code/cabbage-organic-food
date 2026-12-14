@@ -55,10 +55,10 @@ const Checkout = () => {
           />
         </Container>
     </section>
-    <section className="w-full py-16 md:py-24 bg-[#FAFAFA]">
+    <section className="w-full">
       <Container>
-        <div className="mb-8">
-          <h1 className="text-xl sm:text-2xl font-bold text-[#222222]">
+        <div className="mt-20">
+          <h1 className="text-[28px] sm:text-2xl font-bold text-[#222222]">
             Xprako Demo
           </h1>
           <p className="text-xs text-[#647589] mt-1">
@@ -66,11 +66,11 @@ const Checkout = () => {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <div className="grid grid-cols-1 lg:grid-cols-12 md:py-24 gap-8 items-start">
           {/* Left: Contact & Shipping Form (7 cols) */}
           <form
             onSubmit={handleContinueShipping}
-            className="lg:col-span-7 bg-white border border-gray-200 rounded-xs p-6 sm:p-8 space-y-6"
+            className="lg:col-span-7 bg-[#F4F4FC] rounded-xs p-6 sm:p-8 space-y-6"
           >
             {/* Contact Information */}
             <div>
@@ -97,7 +97,7 @@ const Checkout = () => {
                   setStatusMessage("");
                 }}
                 placeholder="Email or mobile phone number"
-                className="w-full border border-gray-200 rounded-xs px-3.5 py-2.5 text-xs sm:text-sm text-[#222222] placeholder:text-[#647589] focus:outline-none focus:border-[#80B500]"
+                className="w-full border-b-2 border-gray-200 rounded-xs px-3.5 py-2.5 text-xs sm:text-sm text-[#222222] placeholder:text-[#647589] focus:outline-none focus:border-[#80B500]"
               />
 
               <label className="flex items-center gap-2 text-xs text-[#647589] mt-3 cursor-pointer">
@@ -125,14 +125,14 @@ const Checkout = () => {
                       setStatusMessage("");
                     }}
                     placeholder="First name (optional)"
-                    className="w-full border border-gray-200 rounded-xs px-3.5 py-2.5 text-xs sm:text-sm text-[#222222] placeholder:text-[#647589] focus:outline-none focus:border-[#80B500]"
+                    className="w-full border-b-2 border-gray-200 rounded-xs px-3.5 py-2.5 text-xs sm:text-sm text-[#222222] placeholder:text-[#647589] focus:outline-none focus:border-[#80B500]"
                   />
                   <input
                     type="text"
                     value={lastName}
                     onChange={(e) => setLastName(e.target.value)}
                     placeholder="Last name"
-                    className="w-full border border-gray-200 rounded-xs px-3.5 py-2.5 text-xs sm:text-sm text-[#222222] placeholder:text-[#647589] focus:outline-none focus:border-[#80B500]"
+                    className="w-full border-b-2 border-gray-200 rounded-xs px-3.5 py-2.5 text-xs sm:text-sm text-[#222222] placeholder:text-[#647589] focus:outline-none focus:border-[#80B500]"
                   />
                 </div>
 
@@ -144,7 +144,7 @@ const Checkout = () => {
                     setStatusMessage("");
                   }}
                   placeholder="Address"
-                  className="w-full border border-gray-200 rounded-xs px-3.5 py-2.5 text-xs sm:text-sm text-[#222222] placeholder:text-[#647589] focus:outline-none focus:border-[#80B500]"
+                  className="w-full border-b-2 border-gray-200 rounded-xs px-3.5 py-2.5 text-xs sm:text-sm text-[#222222] placeholder:text-[#647589] focus:outline-none focus:border-[#80B500]"
                 />
 
                 <input
@@ -152,7 +152,7 @@ const Checkout = () => {
                   value={apartment}
                   onChange={(e) => setApartment(e.target.value)}
                   placeholder="Apartment, suite, etc. (optional)"
-                  className="w-full border border-gray-200 rounded-xs px-3.5 py-2.5 text-xs sm:text-sm text-[#222222] placeholder:text-[#647589] focus:outline-none focus:border-[#80B500]"
+                  className="w-full border-b-2 border-gray-200 rounded-xs px-3.5 py-2.5 text-xs sm:text-sm text-[#222222] placeholder:text-[#647589] focus:outline-none focus:border-[#80B500]"
                 />
 
                 <input
@@ -160,7 +160,7 @@ const Checkout = () => {
                   value={city}
                   onChange={(e) => setCity(e.target.value)}
                   placeholder="City"
-                  className="w-full border border-gray-200 rounded-xs px-3.5 py-2.5 text-xs sm:text-sm text-[#222222] placeholder:text-[#647589] focus:outline-none focus:border-[#80B500]"
+                  className="w-full border-b-2 border-gray-200 rounded-xs px-3.5 py-2.5 text-xs sm:text-sm text-[#222222] placeholder:text-[#647589] focus:outline-none focus:border-[#80B500]"
                 />
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
@@ -169,14 +169,14 @@ const Checkout = () => {
                     value={country}
                     onChange={(e) => setCountry(e.target.value)}
                     placeholder="Country / Region"
-                    className="w-full border border-gray-200 rounded-xs px-3.5 py-2.5 text-xs sm:text-sm text-[#222222] placeholder:text-[#647589] focus:outline-none focus:border-[#80B500]"
+                    className="w-full border-b-2 border-gray-200 rounded-xs px-3.5 py-2.5 text-xs sm:text-sm text-[#222222] placeholder:text-[#647589] focus:outline-none focus:border-[#80B500]"
                   />
                   <input
                     type="text"
                     value={postalCode}
                     onChange={(e) => setPostalCode(e.target.value)}
                     placeholder="Postal Code"
-                    className="w-full border border-gray-200 rounded-xs px-3.5 py-2.5 text-xs sm:text-sm text-[#222222] placeholder:text-[#647589] focus:outline-none focus:border-[#80B500]"
+                    className="w-full border-b-2 border-gray-200 rounded-xs px-3.5 py-2.5 text-xs sm:text-sm text-[#222222] placeholder:text-[#647589] focus:outline-none focus:border-[#80B500]"
                   />
                 </div>
               </div>
@@ -199,8 +199,9 @@ const Checkout = () => {
           </form>
 
           {/* Right: Order Summary & Totals (5 cols) */}
-          <div className="lg:col-span-5 bg-white border border-gray-200 rounded-xs p-6 sm:p-8 space-y-6">
-            {cartItems.length === 0 ? (
+          <div className="lg:col-span-5 rounded-xs space-y-6">
+            <div className="p-2 ">
+              {cartItems.length === 0 ? (
               <p className="text-xs sm:text-sm text-[#647589] text-center py-6">
                 No items in cart.{" "}
                 <Link href="/Shop" className="text-[#80B500] font-semibold">
@@ -208,14 +209,14 @@ const Checkout = () => {
                 </Link>
               </p>
             ) : (
-              <div className="divide-y divide-gray-100">
+              <div className="divide-y divide-gray-100  border-b-2 border-gray-300 ">
                 {cartItems.map((item, idx) => (
                   <div
                     key={`${item.id}-${item.title}-${idx}`}
                     className="py-3.5 first:pt-0 flex items-center justify-between gap-4"
                   >
                     <div className="flex items-center gap-3.5">
-                      <div className="w-12 h-12 bg-[#D9D9D9] rounded-xs relative overflow-hidden shrink-0">
+                      <div className="w-20.75 h-21.75 bg-[#D9D9D9] rounded-xs relative overflow-hidden shrink-0">
                         {item.image && (
                           <Image
                             src={item.image}
@@ -225,7 +226,7 @@ const Checkout = () => {
                           />
                         )}
                       </div>
-                      <div>
+                      <div className="flex flex-col gap-y-2">
                         <p className="text-xs sm:text-sm font-semibold text-[#222222]">
                           {item.title}
                         </p>
@@ -239,31 +240,35 @@ const Checkout = () => {
                     </div>
 
                     <span className="text-xs sm:text-sm font-semibold text-[#222222]">
-                      ${(Number(item.price) * item.quantity).toFixed(2)}
+                      £{(Number(item.price) * item.quantity).toFixed(2)}
                     </span>
                   </div>
                 ))}
               </div>
             )}
-
-            <div className="border-t border-gray-200 pt-4 space-y-2.5 text-xs sm:text-sm">
-              <div className="flex items-center justify-between">
+            </div>
+            <div className="bg-[#F4F4FC] p-5 flex flex-col gap-y-5">
+              <div className="pt-4 space-y-2.5 text-xs sm:text-sm">
+              <div className="flex items-center justify-between border-b-2 pb-2 border-gray-200 ">
                 <span className="text-[#647589]">Subtotals</span>
                 <span className="font-semibold text-[#222222]">
-                  ${totalPrice.toFixed(2)}
+                  £{totalPrice.toFixed(2)}
                 </span>
               </div>
-              <div className="flex items-center justify-between">
+              <div className="flex items-center justify-between border-b-2 pb-2 border-gray-200 ">
                 <span className="text-[#647589]">Totals</span>
                 <span className="font-bold text-[#222222]">
-                  ${grandTotal.toFixed(2)}
+                  £{grandTotal.toFixed(2)}
                 </span>
               </div>
             </div>
 
-            <p className="text-[11px] text-[#647589]">
+            <label className="flex items-center gap-x-2 text-[11px] text-[#647589]">
+              <input 
+              className= "accent-[#80B500] rounded-xs cursor-pointer"
+              type="checkbox" />
               Shipping &amp; taxes calculated at checkout
-            </p>
+            </label>
 
             <button
               type="button"
@@ -272,12 +277,14 @@ const Checkout = () => {
             >
               Proceed To Checkout
             </button>
+              </div>
           </div>
         </div>
       </Container>
       <Image
         src={company_logo}
         alt="company_logo"
+        className="w-full h-30"
         />
     </section>
     </>

@@ -22,7 +22,6 @@ export default function CartPage() {
 
   return (
     <div className="w-full bg-white">
-      {/* Breadcrumb Banner */}
       <section className="w-full relative bg-[#F6F6F6] p-40">
         <Container>
           <h1 className="text-3xl sm:text-5xl font-bold text-[#222222] mb-2">
@@ -69,7 +68,7 @@ export default function CartPage() {
                 <div className="overflow-x-auto">
                   <table className="w-full text-left border-collapse">
                     <thead>
-                      <tr className="text-xs font-bold text-[#222222] border-b border-gray-200">
+                      <tr className="text-[22px] font-bold text-[#222222] border-b border-gray-200">
                         <th className="py-3.5 pr-4">Product</th>
                         <th className="py-3.5 px-4">Price</th>
                         <th className="py-3.5 px-4">Quantity</th>
@@ -159,17 +158,18 @@ export default function CartPage() {
                 </div>
 
                 {/* Bottom Promo Code & Clear Cart Bar */}
-                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-6 mt-4 border-t border-gray-100">
+                <div className="flex items-center sm:flex-row sm:items-center justify-between gap-4 pt-6 mt-4 border-t border-gray-100">
                   <div className="flex items-center gap-2">
-                    <input
+                    <div className="flex flex-col">
+                      <p className="text-[14px]">Add promo Code</p>
+                      <input
                       type="text"
-                      placeholder="Add promo Code"
-                      className="border border-gray-200 rounded-xs px-3 py-2 text-xs text-[#222222] w-44 sm:w-52 focus:outline-none focus:border-[#80B500]"
-                    />
+                      placeholder=""
+                      className="border-2 border-gray-200 rounded-xs px-3 py-2 text-xs text-[#222222] w-44 sm:w-52 focus:outline-none focus:border-[#80B500]"/>
+                    </div>
                     <button
                       type="button"
-                      className="bg-[#80B500] hover:bg-[#0A472E] text-white text-[11px] font-semibold uppercase px-4 py-2.5 rounded-xs transition-colors cursor-pointer"
-                    >
+                      className="bg-[#80B500] hover:bg-[#0A472E] -ml-10 mt-5.5 text-white text-[11px] font-semibold uppercase px-3 py-2.5 rounded-xs transition-colors cursor-pointer">
                       APPLY
                     </button>
                   </div>
@@ -177,7 +177,7 @@ export default function CartPage() {
                   <button
                     type="button"
                     onClick={clearCart}
-                    className="border border-gray-200 hover:border-red-400 hover:text-red-500 text-[#647589] text-xs font-medium px-4 py-2 rounded-xs transition-colors self-start sm:self-auto cursor-pointer"
+                    className="border border-[#80B500] text-[#80B500] text-[12px] font-medium px-4 py-2 rounded-xs transition-colors self-start sm:self-auto cursor-pointer"
                   >
                     Clear Cart
                   </button>
@@ -187,19 +187,19 @@ export default function CartPage() {
               {/* Right: Cart Totals + Calculate Shipping (4 cols) */}
               <div className="lg:col-span-4 space-y-6">
                 {/* Cart Totals Card */}
-                <div className="bg-white border border-gray-200 rounded-xs p-6">
-                  <h2 className="text-base font-bold text-[#222222] mb-4">
+                <div className="">
+                  <h2 className="text-[22px] font-bold text-[#222222] mb-4 text-center">
                     Cart Totals
                   </h2>
-
-                  <div className="space-y-3 text-xs sm:text-sm border-b border-gray-100 pb-4">
-                    <div className="flex items-center justify-between">
+                  <div className="bg-[#F4F4FC] flex flex-col gap-y-5 rounded-xs p-6">
+                    <div className="space-y-3 text-xs sm:text-sm">
+                    <div className="flex items-center justify-between py-4 border-b-2 border-gray-200">
                       <span className="text-[#647589]">Subtotal</span>
                       <span className="font-semibold text-[#222222]">
                         ${totalPrice.toFixed(2)}
                       </span>
                     </div>
-                    <div className="flex items-center justify-between">
+                    <div className="flex items-center justify-between py-4 border-b-2 border-gray-200">
                       <span className="text-[#647589]">Total</span>
                       <span className="font-bold text-[#222222]">
                         ${grandTotal.toFixed(2)}
@@ -207,9 +207,12 @@ export default function CartPage() {
                     </div>
                   </div>
 
-                  <p className="text-[11px] text-[#647589] mt-3 mb-4">
+                  <label className="text-[11px] text-[#647589] flex items-center gap-x-2 mt-3 mb-4">
+                    <input 
+                    className="accent-[#80B500]"
+                    type="checkbox" />
                     Shipping &amp; taxes calculated at checkout
-                  </p>
+                  </label>
 
                   <Link
                     href="/Checkout"
@@ -217,30 +220,30 @@ export default function CartPage() {
                   >
                     Proceed To Checkout
                   </Link>
+                  </div>
                 </div>
 
                 {/* Calculate Shipping Card */}
-                <div className="bg-white border border-gray-200 rounded-xs p-6">
-                  <h3 className="text-base font-bold text-[#222222] mb-4 text-center">
+                <div className="">
+                  <h3 className="text-[22px] font-bold text-[#222222] mb-4 text-center">
                     Calculate Shipping
                   </h3>
-
-                  <div className="space-y-3">
+                  <div className="bg-[#F4F4FC] p-6 flex flex-col gap-y-6">
                     <input
                       type="text"
                       defaultValue="Bangladesh"
                       placeholder="Country / Region"
-                      className="w-full border border-gray-200 rounded-xs px-3 py-2 text-xs text-[#222222] focus:outline-none focus:border-[#80B500]"
+                      className="w-full border-b-2 border-gray-200 rounded-xs px-3 py-2 text-xs text-[#222222] focus:outline-none focus:border-[#80B500]"
                     />
                     <input
                       type="text"
                       placeholder="City / Address"
-                      className="w-full border border-gray-200 rounded-xs px-3 py-2 text-xs text-[#222222] focus:outline-none focus:border-[#80B500]"
+                      className="w-full border-b-2 border-gray-200 rounded-xs px-3 py-2 text-xs text-[#222222] focus:outline-none focus:border-[#80B500]"
                     />
                     <input
                       type="text"
                       placeholder="Postal Code"
-                      className="w-full border border-gray-200 rounded-xs px-3 py-2 text-xs text-[#222222] focus:outline-none focus:border-[#80B500]"
+                      className="w-full border-b-2 border-gray-200 rounded-xs px-3 py-2 text-xs text-[#222222] focus:outline-none focus:border-[#80B500]"
                     />
                     <button
                       type="button"

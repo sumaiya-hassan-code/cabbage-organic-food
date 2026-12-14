@@ -7,7 +7,7 @@ export const Companylogo = () => {
         <Image
         src={company_logo}
         alt="company_logo"
-        className="w-full"
+        className="w-full mx-auto"
         />
     </div>
   )
