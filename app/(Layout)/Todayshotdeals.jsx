@@ -4,7 +4,6 @@ import React, { useState, useEffect } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import Container from "../(Componant)/Container";
-
 import honeyImg from "../../public/ggg.png"; 
 
 export const HotDealBanner = () => {
@@ -125,16 +124,15 @@ useEffect(() => {
 
             <div className="flex items-center justify-center lg:justify-start gap-6">
               <Link
-                href="/shop"
+                href="/Shop"
                 className="bg-[#80B500] hover:bg-[#6d9a00] text-white font-semibold text-sm sm:text-base px-8 py-3.5 transition-colors duration-300"
               >
                 Shop Now
               </Link>
 
               <Link
-                href="/deals"
-                className="text-[#80B500] hover:text-[#6d9a00] font-semibold text-sm sm:text-base underline underline-offset-4 transition-colors duration-300"
-              >
+                href=""
+                className="text-[#80B500] hover:text-[#6d9a00] font-semibold text-sm sm:text-base underline underline-offset-4 transition-colors duration-300">
                 Deal of The Day
               </Link>
             </div>

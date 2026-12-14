@@ -4,8 +4,6 @@ import React, { useState } from "react";
 import Image from "next/image";
 import Container from "../(Componant)/Container";
 import { FaStar, FaCheck } from "react-icons/fa";
-
-// আপনার public ফোল্ডারে থাকা ছবির নাম এখানে ইমপোর্ট করুন
 import oilImg from "../../public/herbal_oil.png";
 
 export const HerbalOilSection = () => {
@@ -27,7 +25,7 @@ export const HerbalOilSection = () => {
             <div className="relative w-[280px] sm:w-[360px] lg:w-[420px] h-auto">
               <Image
                 src={oilImg}
-                alt="Savon Herbal Oil"
+                alt="Herbal Oil"
                 className="w-full h-auto object-contain"
                 priority
               />
@@ -79,7 +77,7 @@ export const HerbalOilSection = () => {
                 ADD TO CART
               </button>
 
-              <div className="flex items-center border border-gray-300 bg-white h-[42px]">
+              <div className="flex items-center border border-gray-300 bg-white h-10.5">
                 <span className="px-4 text-sm font-semibold text-gray-800 select-none">
                   {quantity}
                 </span>

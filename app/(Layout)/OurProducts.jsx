@@ -29,7 +29,7 @@ const allProducts = [
     title: "Olive Oil",
     tag: "GARDEN.SAFE.SEED",
     price: "19.00",
-    categories: ["Food & Drinks", "Bread & Cake"],
+    categories: ["Food & Drinks"],
     image: null,
   },
   {
@@ -69,7 +69,7 @@ const allProducts = [
     title: "Mashroom",
     tag: "GARDEN.SAFE.SEED",
     price: "19.00",
-    categories: ["Food & Drinks", "Vegetables", "Fish & meat"],
+    categories: ["Food & Drinks", "Vegetables"],
     image: null,
   },
   {
@@ -77,7 +77,7 @@ const allProducts = [
     title: "Apples",
     tag: "GARDEN.SAFE.SEED",
     price: "19.00",
-    categories: ["Food & Drinks", "Vegetables", "Fish & meat"],
+    categories: ["Food & Drinks"],
     image: null,
   },
 ];
@@ -90,7 +90,7 @@ export const OurProducts = () => {
   );
 
 
-  const { addToCart, lastAddedTitle } = useCart();
+  const { addToCart } = useCart();
 
   return (
     <section className="py-16 bg-white">
