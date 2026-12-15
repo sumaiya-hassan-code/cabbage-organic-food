@@ -3,19 +3,7 @@ import React, { useMemo, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import Container from "../../(Componant)/Container";
-import {
-  FaSearch,
-  FaCalendarAlt,
-  FaRegComments,
-  FaPlay,
-  FaFacebookF,
-  FaTwitter,
-  FaInstagram,
-  FaLinkedinIn,
-  FaArrowLeft,
-  FaArrowRight,
-  FaStar,
-} from "react-icons/fa";
+import { FaSearch,FaCalendarAlt,FaRegComments,FaPlay,FaFacebookF,FaTwitter,FaInstagram,FaLinkedinIn,FaArrowLeft,FaArrowRight,FaStar} from "react-icons/fa";
 
 const BLOG_CATEGORIES = [
   { name: "All Categories", count: 12 },
@@ -69,6 +57,15 @@ const BLOG_POSTS = [
     hasVideo: false,
     image: null,
   },
+];
+
+const categories = [
+  { id : 1 , name : "Business"},
+  { id : 2 , name : "Healthy"},
+  { id : 3 , name : "Organic"},
+  { id : 4 , name : "pastas"},
+  { id : 5 , name : "Toamtos"},
+  { id : 6 , name : "Topics"}
 ];
 
 export default function BlogPage() {
@@ -347,17 +344,16 @@ export default function BlogPage() {
                 </div>
               </div>
 
-              {/* 6. Instagram Gallery Grid */}
-              <div className="bg-white border border-gray-200 rounded-xs p-6">
-                <h3 className="text-sm font-bold text-[#222222] mb-4">
-                  Instagram
+               {/* catagories Grid */}
+              <div className="bg-white shadow-md rounded-xs p-6">
+                <h3 className="text-[20px] font-bold text-[#222222] mb-4 border-b-2 border-gray-200 relative after:absolute after:h-[2px] after:w-8 after:bg-[#80B500] after:top-2/3 after:right-25">
+                  Catagories
                 </h3>
-                <div className="grid grid-cols-3 gap-2">
-                  {Array.from({ length: 6 }).map((_, idx) => (
-                    <div
-                      key={idx}
-                      className="aspect-square bg-[#D9D9D9] rounded-xs hover:opacity-80 transition-opacity"
-                    />
+                <div className="grid grid-cols-3 gap-4">
+                  {categories.map((item) => (
+                    <div key={item.id} className="py-2 px-1 text-center border border-[#80B500] text-[#80B500] text-[14px] rounded-full hover:text-white hover:bg-[#80B500] transition-all duration-300">
+                      {item.name}
+                    </div>
                   ))}
                 </div>
               </div>
