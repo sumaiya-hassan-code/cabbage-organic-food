@@ -4,7 +4,8 @@ import Link from "next/link";
 import Image from "next/image";
 import { useSearchParams } from "next/navigation";
 import Container from "../../(Componant)/Container";
-import { FaCalendarAlt, FaRegComments, FaCheckCircle,FaPlay, FaSearch, FaStar, FaFacebookF, FaTwitter,FaInstagram,FaLinkedinIn,} from "react-icons/fa";
+import { FaCalendarAlt, FaRegComments, FaCheckCircle,FaPlay, FaSearch, FaStar, FaFacebookF, FaTwitter,FaInstagram,FaLinkedinIn,FaGooglePlusG,} from "react-icons/fa";
+import { IoMdContact } from "react-icons/io";
 
 const BLOG_ARTICLES = [
   {
@@ -84,10 +85,11 @@ const INITIAL_COMMENTS = [
 ];
 
 const SIDEBAR_CATEGORIES = [
-  { name: "Organic Farming", count: 4 },
-  { name: "Healthy Recipes", count: 3 },
-  { name: "Fresh Juices", count: 3 },
-  { name: "Nutrition Tips", count: 2 },
+  { name: "Vegetables", count: 14 },
+  { name: "Herbel Medicine", count: 21 },
+  { name: "Olive Oil massage", count: 17 },
+  { name: "Fishes & meats ", count: 265 },
+  { name: "Organic Foods ", count: 9 },
 ];
 
 const categories = [
@@ -168,9 +170,6 @@ function BlogDetailsContent() {
                     <FaRegComments className="text-[#80B500]" />
                     {article.commentsCount + comments.length - INITIAL_COMMENTS.length}{" "}
                     Comments
-                  </span>
-                  <span className="text-[#80B500] font-medium">
-                    {article.category}
                   </span>
                 </div>
 
@@ -263,13 +262,9 @@ function BlogDetailsContent() {
               </div>
 
               {/* Write a Review / Comment Form */}
-              <div className="bg-white border border-gray-200 rounded-xs p-6 sm:p-8 text-left">
-                <h2 className="text-lg font-bold text-[#222222] mb-1">
-                  Write a Review
-                </h2>
-                <p className="text-xs text-[#647589] mb-5">
-                  Your email address will not be published. Required fields are
-                  marked *
+              <div className="bg-[#F4F4F8] rounded-xs p-6 sm:p-8 text-left">
+                <p className="text-[22px] font-bold text-[#232323] mb-5 relative before:absolute before:h-5.5 before:w-1 before:bg-[#80B500] before:top-1 before:-ml-2 ml-2 ">
+                  Write A Review
                 </p>
 
                 <form onSubmit={handleCommentSubmit} className="space-y-4">
@@ -282,7 +277,7 @@ function BlogDetailsContent() {
                         setFormMessage("");
                       }}
                       placeholder="Your Name *"
-                      className="w-full border border-gray-200 rounded-xs px-3.5 py-2.5 text-xs sm:text-sm text-[#222222] focus:outline-none focus:border-[#80B500]"
+                      className="w-full border-b-2 border-gray-200 rounded-xs px-3.5 py-2.5 text-xs sm:text-sm text-[#133344] focus:outline-none focus:border-[#80B500]"
                     />
                     <input
                       type="email"
@@ -292,7 +287,7 @@ function BlogDetailsContent() {
                         setFormMessage("");
                       }}
                       placeholder="Your Email *"
-                      className="w-full border border-gray-200 rounded-xs px-3.5 py-2.5 text-xs sm:text-sm text-[#222222] focus:outline-none focus:border-[#80B500]"
+                      className="w-full border-b-2 border-gray-200 rounded-xs px-3.5 py-2.5 text-xs sm:text-sm text-[#133344] focus:outline-none focus:border-[#80B500]"
                     />
                   </div>
 
@@ -304,8 +299,15 @@ function BlogDetailsContent() {
                       setFormMessage("");
                     }}
                     placeholder="Write your comment *"
-                    className="w-full border border-gray-200 rounded-xs px-3.5 py-2.5 text-xs sm:text-sm text-[#222222] focus:outline-none focus:border-[#80B500]"
+                    className="w-full border-b-2 border-gray-200 rounded-xs px-3.5 py-2.5 text-xs sm:text-sm text-[#133344] focus:outline-none focus:border-[#80B500]"
                   />
+
+                  <label className="flex items-center gap-x-2">
+                    <input 
+                    className="accent-[#80B500]" 
+                    type="checkbox" />
+                    <p className="text-[14px] text-[#133344]">Save my name, email, and website in this browser for the next time I comment.</p>
+                  </label>
 
                   <button
                     type="submit"
@@ -325,25 +327,44 @@ function BlogDetailsContent() {
 
             {/* Right Column: Sidebar (4 cols) */}
             <aside className="lg:col-span-3 space-y-6">
-              {/* Author Card */}
-              <div className="bg-white flex flex-col text-center gap-y-3 shadow-md rounded-xs p-6">
-                <div className="w-20 h-20 rounded-full bg-[#D9D9D9] mx-auto mb-3" />
-                <h3 className="text-base font-bold text-[#222222]">
-                  Jehnny Rose
-                </h3>
-                <p className="text-xs text-[#647589] mb-2">
-                  Traveller/Photographer
-                </p>
-                <div className="flex items-center justify-center gap-1 text-amber-400 text-xs mb-3">
-                  <FaStar />
-                  <FaStar />
-                  <FaStar />
-                  <FaStar />
-                  <FaStar />
-                </div>
-                <p className="text-xs text-[#647589] leading-relaxed">
-                  Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore
-                </p>
+              {/* 1. Author Card */}
+              <div className="bg-white border border-gray-200 rounded-xs p-6 flex flex-col text-center">
+                              <div className="w-20 h-20 rounded-full bg-[#D9D9D9] mx-auto mb-3" />
+                              <h3 className="text-base font-bold text-[#222222]">
+                                Jehnny Rose
+                              </h3>
+                              <p className="text-xs text-[#5C727D] mb-2">
+                                Traveller/Photographer
+                              </p>
+                              <div className="flex items-center justify-center gap-1 text-amber-400 text-xs mb-3">
+                                <FaStar/>
+                                <FaStar/>
+                                <FaStar/>
+                                <FaStar/>
+                                <FaStar/>
+                              </div>
+                              <p className="text-xs text-[#5C727D] leading-relaxed">
+                                Lorem ipsum dolor sit amet, consectetur
+                                adipisicing elit, sed do eiusmod tempor
+                                incididunt ut labore
+                              </p>
+                              <div className="flex text-center mx-auto mt-5 items-center gap-2.5">
+                                {[
+                                  { icon: FaFacebookF, label: "Facebook" },
+                                  { icon: FaTwitter, label: "Twitter" },
+                                  { icon: FaInstagram, label: "Instagram" },
+                                  { icon: FaGooglePlusG, label: "GooglePlusG" },
+                                ].map(({ icon: Icon, label }) => (
+                                  <a
+                                    key={label}
+                                    href="#follow"
+                                    aria-label={label}
+                                    className="w-8 h-8 rounded-full bg-gray-100 hover:bg-[#80B500] text-[#222222] hover:text-white flex items-center justify-center text-xs transition-colors"
+                                  >
+                                    <Icon/>
+                                  </a>
+                                ))}
+                              </div>
               </div>
 
               {/* Search */}
@@ -422,7 +443,7 @@ function BlogDetailsContent() {
                     { icon: FaFacebookF, label: "Facebook" },
                     { icon: FaTwitter, label: "Twitter" },
                     { icon: FaInstagram, label: "Instagram" },
-                    { icon: FaLinkedinIn, label: "LinkedIn" },
+                    { icon: FaGooglePlusG, label: "GooglePlusG" },
                   ].map(({ icon: Icon, label }) => (
                     <a
                       key={label}

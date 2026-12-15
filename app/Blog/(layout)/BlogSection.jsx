@@ -4,13 +4,14 @@ import Link from "next/link";
 import Image from "next/image";
 import Container from "../../(Componant)/Container";
 import { FaSearch,FaCalendarAlt,FaRegComments,FaPlay,FaFacebookF,FaTwitter,FaInstagram,FaLinkedinIn,FaArrowLeft,FaArrowRight,FaStar} from "react-icons/fa";
+import { FaGooglePlusG } from "react-icons/fa";
 
 const BLOG_CATEGORIES = [
-  { name: "All Categories", count: 12 },
-  { name: "Organic Farming", count: 4 },
-  { name: "Healthy Recipes", count: 3 },
-  { name: "Fresh Juices", count: 3 },
-  { name: "Nutrition Tips", count: 2 },
+  { name: "Vegetables", count: 14 },
+  { name: "Herbel Medicine", count: 21 },
+  { name: "Olive Oil massage", count: 17 },
+  { name: "Fishes & meats ", count: 265 },
+  { name: "Organic Foods ", count: 9 },
 ];
 
 const BLOG_POSTS = [
@@ -19,7 +20,7 @@ const BLOG_POSTS = [
     title: "How Organic Vegetables Support Everyday Immunity and Wellness",
     date: "Dec 10, 2026",
     comments: 14,
-    category: "Organic Farming",
+    category: "Vegetables",
     excerpt:"Locally grown seasonal produce retains higher natural nutrients and flavor while supporting sustainable farming practices in your community.",
     hasVideo: false,
     image: null,
@@ -29,7 +30,7 @@ const BLOG_POSTS = [
     title: "Cold-Pressed Fruit Juices vs Packaged Drinks: What Makes the Difference",
     date: "Dec 06, 2026",
     comments: 9,
-    category: "Fresh Juices",
+    category: "Herbel Medicine",
     excerpt:
     "Discover how gentle cold-pressing preserves natural enzymes, vitamins, and crisp orchard taste without added preservatives.",
     hasVideo: false,
@@ -40,7 +41,7 @@ const BLOG_POSTS = [
     title: "Inside Our Farm-to-Table Harvest Process for Fresh Greens",
     date: "Dec 02, 2026",
     comments: 21,
-    category: "Organic Farming",
+    category: "Olive Oil massage",
     excerpt:
       "Take a closer look at how morning-harvested greens are cleaned, packed, and delivered directly to keep every leaf crisp.",
     hasVideo: true,
@@ -51,7 +52,7 @@ const BLOG_POSTS = [
     title: "Five Simple Breakfast Bowls Using Seasonal Fruits and Seeds",
     date: "Nov 28, 2026",
     comments: 11,
-    category: "Healthy Recipes",
+    category: "Fishes & meats",
     excerpt:
       "Quick, balanced morning recipes combining fresh berries, crunchy seeds, and natural honey for lasting daily energy.",
     hasVideo: false,
@@ -220,15 +221,15 @@ export default function BlogPage() {
             </div>
 
             {/* Right Column: Sidebar Widgets (4 cols) */}
-            <aside className="lg:col-span-4 space-y-6">
+            <aside className="lg:col-span-3 space-y-6">
               {/* 1. Author Card */}
-              <div className="bg-white border border-gray-200 rounded-xs p-6 text-center">
-                <div className="w-20 h-20 rounded-full bg-[#D9D9D9] mx-auto mb-3 overflow-hidden" />
+              <div className="bg-white border border-gray-200 rounded-xs p-6 flex flex-col text-center">
+                <div className="w-20 h-20 rounded-full bg-[#D9D9D9] mx-auto mb-3" />
                 <h3 className="text-base font-bold text-[#222222]">
-                  Rosalina D. Willaimson
+                  Jehnny Rose
                 </h3>
-                <p className="text-xs text-[#647589] mb-2">
-                  Organic Food Blogger
+                <p className="text-xs text-[#5C727D] mb-2">
+                  Traveller/Photographer
                 </p>
                 <div className="flex items-center justify-center gap-1 text-amber-400 text-xs mb-3">
                   <FaStar/>
@@ -237,15 +238,33 @@ export default function BlogPage() {
                   <FaStar/>
                   <FaStar/>
                 </div>
-                <p className="text-xs text-[#647589] leading-relaxed">
-                  Sharing farm-fresh nutrition guides, seasonal recipes, and
-                  healthy lifestyle stories.
+                <p className="text-xs text-[#5C727D] leading-relaxed">
+                  Lorem ipsum dolor sit amet, consectetur
+                  adipisicing elit, sed do eiusmod tempor
+                  incididunt ut labore
                 </p>
+                <div className="flex text-center mx-auto mt-5 items-center gap-2.5">
+                  {[
+                    { icon: FaFacebookF, label: "Facebook" },
+                    { icon: FaTwitter, label: "Twitter" },
+                    { icon: FaInstagram, label: "Instagram" },
+                    { icon: FaGooglePlusG, label: "GooglePlusG" },
+                  ].map(({ icon: Icon, label }) => (
+                    <a
+                      key={label}
+                      href="#follow"
+                      aria-label={label}
+                      className="w-8 h-8 rounded-full bg-gray-100 hover:bg-[#80B500] text-[#222222] hover:text-white flex items-center justify-center text-xs transition-colors"
+                    >
+                      <Icon/>
+                    </a>
+                  ))}
+                </div>
               </div>
 
               {/* 2. Search Widget */}
               <div className="bg-white border border-gray-200 rounded-xs p-6">
-                <h3 className="text-sm font-bold text-[#222222] mb-3">
+                <h3 className="text-[20px] font-bold text-[#222222] mb-4 border-b-2 border-gray-200 relative after:absolute after:h-[2px] after:w-8 after:bg-[#80B500] after:top-2/3 after:right-35">
                   Search
                 </h3>
                 <div className="flex items-center border border-gray-200 rounded-xs overflow-hidden">
@@ -268,7 +287,7 @@ export default function BlogPage() {
 
               {/* 3. Categories Widget */}
               <div className="bg-white border border-gray-200 rounded-xs p-6">
-                <h3 className="text-sm font-bold text-[#222222] mb-4">
+                <h3 className="text-[20px] font-bold text-[#222222] mb-4 border-b-2 border-gray-200 relative after:absolute after:h-[2px] after:w-8 after:bg-[#80B500] after:top-2/3 after:right-25">
                   Categories
                 </h3>
                 <ul className="space-y-2">
@@ -296,7 +315,7 @@ export default function BlogPage() {
 
               {/* 4. Latest Blogs Widget */}
               <div className="bg-white border border-gray-200 rounded-xs p-6">
-                <h3 className="text-sm font-bold text-[#222222] mb-4">
+                <h3 className="text-[20px] font-bold text-[#222222] mb-4 border-b-2 border-gray-200 relative after:absolute after:h-[2px] after:w-8 after:bg-[#80B500] after:top-2/3 after:right-21">
                   Latest Blogs
                 </h3>
                 <div className="space-y-4">
@@ -308,12 +327,12 @@ export default function BlogPage() {
                         )}
                       </div>
                       <div className="text-left">
+                        <p className="flex items-center gap-x-2 text-[9px] text-[#133344] mt-1">
+                          <FaCalendarAlt className="text-[#80B500]" />{recent.date}
+                        </p>
                         <Link className="text-xs font-semibold text-[#222222] hover:text-[#80B500] line-clamp-2 transition-colors" href="{`/BlogDetails?id=${recent.id}`}">
                           {recent.title}
                         </Link>
-                        <p className="text-[11px] text-[#647589] mt-1">
-                          {recent.date}
-                        </p>
                       </div>
                     </div>
                   ))}
@@ -322,7 +341,7 @@ export default function BlogPage() {
 
               {/* 5. Follow Us Widget */}
               <div className="bg-white border border-gray-200 rounded-xs p-6">
-                <h3 className="text-sm font-bold text-[#222222] mb-4">
+                <h3 className="text-[20px] font-bold text-[#222222] mb-4 border-b-2 border-gray-200 relative after:absolute after:h-[2px] after:w-8 after:bg-[#80B500] after:top-2/3 after:right-28">
                   Follow Us
                 </h3>
                 <div className="flex items-center gap-2.5">
@@ -330,7 +349,7 @@ export default function BlogPage() {
                     { icon: FaFacebookF, label: "Facebook" },
                     { icon: FaTwitter, label: "Twitter" },
                     { icon: FaInstagram, label: "Instagram" },
-                    { icon: FaLinkedinIn, label: "LinkedIn" },
+                    { icon: FaGooglePlusG, label: "GooglePlusG" },
                   ].map(({ icon: Icon, label }) => (
                     <a
                       key={label}
