@@ -1,12 +1,13 @@
 "use client";
-
 import React from "react";
 import Image from "next/image";
 import { FaStar, FaShoppingCart, FaRegHeart, FaSearchPlus } from "react-icons/fa";
 import { useCart } from "./CartContext";
+import Link from "next/link";
+
 const ProductCard = ({ product }) => {
 
-  const {addToCart,lastAddedTitle} = useCart();
+  const {addToCart} = useCart();
 
   return (
     <div className="group border border-gray-200 rounded-md shadow-xl p-2 hover:border-[#80B500] transition-all duration-300 bg-white overflow-hidden">
@@ -65,9 +66,11 @@ const ProductCard = ({ product }) => {
           )}
         </div>
 
-        <h3 className="text-gray-800 font-bold text-base mb-1.5 hover:text-[#80B500] transition-colors cursor-pointer">
+        <Link 
+          href={`/ProductDetailsView?id=${product.id}`}
+          className="text-gray-800 font-bold text-base mb-1.5 hover:text-[#80B500] transition-colors cursor-pointer">
           {product.title}
-        </h3>
+        </Link>
 
         <div className="flex items-center gap-2 text-sm font-bold">
           <span className="text-gray-900">${product.price}</span>

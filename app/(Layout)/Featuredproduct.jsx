@@ -70,7 +70,7 @@ const Featuredproduct = () => {
       <Container>
         <div className="flex flex-col text-center mt-50">
           <p className="text-[48px] font-bold text-[#232323]">Featured Products</p>
-          <p className="text-[16px] text[#546375]">A highly efficient slip-ring scanner for today's diagnostic requirements.</p>
+          <p className="text-[16px] text[#546375]">A highly efficient slip-ring scanner for today&apos;s diagnostic requirements.</p>
         </div>
         <div className="mt-20 gap-y-4">
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
