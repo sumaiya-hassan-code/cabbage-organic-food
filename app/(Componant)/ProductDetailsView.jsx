@@ -4,15 +4,13 @@ import Image from "next/image";
 import Link from "next/link";
 import Container from "./Container";
 import { useCart } from "./CartContext";
-import {
-  FaStar,
-  FaChevronLeft,
-  FaChevronRight,
-  FaFacebookF,
-  FaTwitter,
-  FaInstagram,
-  FaCheck,
+import cinnamon from "../../public/Cinnamon.png"
+import company_logo from "../../public/company_logo.png"
+import { FaStar,FaRegHeart ,FaSearchPlus ,FaShoppingCart, FaChevronLeft, FaChevronRight, FaFacebookF, FaTwitter, FaInstagram, FaCheck,
 } from "react-icons/fa";
+import {Products} from "../(Componant)/productsData"
+
+
 
 const COLOR_OPTIONS = [
   { name: "Orange", className: "bg-[#F99A29]" },
@@ -97,6 +95,20 @@ export default function ProductDetailsView({ product }) {
 
   return (
     <div className="w-full bg-white">
+      {/* Banner */}
+      <div className='bg-[#F6F6F6] p-40 relative'>
+        <Container>
+          <h3 className='text-[55px] font-bold text-black'>Single Shop</h3>
+          <p className='text-[18px] text-black gap-x-2'><Link href={"/"} className="hover:text-[#80B500] transition-all duration-300">Home</Link> &gt; Single Shop</p>
+          <Image
+          src={cinnamon}
+          alt='cinnamon'
+          className=' absolute bottom-0 left-0'
+          />
+        </Container>
+      </div>
+
+
       {/* Upper Product Details Block */}
       <section className="w-full py-14 md:py-20 bg-white">
         <Container>
@@ -104,7 +116,7 @@ export default function ProductDetailsView({ product }) {
             {/* Left: Main Box + 3 Thumbnails (6 cols) */}
             <div className="lg:col-span-6 space-y-4">
               {/* Main Preview Box */}
-              <div className="w-full aspect-square bg-[#D9D9D9] rounded-xs relative overflow-hidden flex items-center justify-center">
+              <div className="w-full h-125 aspect-square bg-[#D9D9D9] rounded-xs relative overflow-hidden flex items-center justify-center">
                 {currentImage && (
                   <Image
                     src={currentImage}
@@ -131,32 +143,6 @@ export default function ProductDetailsView({ product }) {
                 >
                   <FaChevronRight />
                 </button>
-              </div>
-
-              {/* 3 Thumbnail Boxes */}
-              <div className="grid grid-cols-3 gap-4">
-                {galleryImages.slice(0, 3).map((imgSrc, idx) => (
-                  <button
-                    key={idx}
-                    type="button"
-                    onClick={() => setActiveThumb(idx)}
-                    aria-label={`Product thumbnail ${idx + 1}`}
-                    className={`aspect-square bg-[#D9D9D9] rounded-xs relative overflow-hidden border-2 transition-colors cursor-pointer ${
-                      activeThumb === idx
-                        ? "border-[#80B500]"
-                        : "border-transparent hover:border-gray-300"
-                    }`}
-                  >
-                    {imgSrc && (
-                      <Image
-                        src={imgSrc}
-                        alt={`${product.title} view ${idx + 1}`}
-                        fill
-                        className="object-cover"
-                      />
-                    )}
-                  </button>
-                ))}
               </div>
             </div>
 
@@ -291,7 +277,7 @@ export default function ProductDetailsView({ product }) {
       </section>
 
       {/* Lower Tabs Section: Description / Additional info / Reviews / Video */}
-      <section className="w-full pb-16 md:pb-24 bg-[#F9F8FE]">
+      <section className="w-full py-16 md:pb-24 bg-[#F9F8FE]">
         <Container>
           {/* Tab Headers */}
           <div className="flex flex-wrap items-center justify-center gap-6 sm:gap-10 border-b border-gray-200 mb-6">
@@ -393,6 +379,79 @@ export default function ProductDetailsView({ product }) {
           </div>
         </Container>
       </section>
+
+
+      {/* Trending Products */}
+      <div className="p-10 flex flex-col text-center">
+        <h3 className="text-[48px] font-bold text-[#232323]">Trending Products</h3>
+        <p className="text-[16px] text-[#546375]">A highly efficient slip-ring scanner for today&apos;s diagnostic requirements.</p>
+      </div>
+      <div className="grid lg:grid-cols-4 sm:grid-cols-1 pb-20 md:grid-cols-2 gap-6 justify-center ga">
+
+        {Products.map((item) =>(
+        <Link key={item.id} href={`/ProductDetailsView?id=${item.id}`}>
+        <div
+          className="group border h-87.5 w-67.5 border-gray-200 rounded-md shadow-xl p-2 hover:border-[#80B500] transition-all duration-300 bg-white overflow-hidden">
+          <div className="relative w-full h-57.75 bg-[#E5E5E5] flex items-center justify-center rounded-md overflow-hidden">
+          {item.image && (
+          <Image
+          src={item.image}
+          alt={item.title}
+          />
+        )}
+        <span className="bg-[#80B500] text-white text-[14px] font-semibold absolute top-2 right-2 px-2.5 py-1 rounded-tl-lg rounded-br-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+              -29%
+        </span>
+        <div className="absolute inset-0 bg-white/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center gap-3">
+                  <button
+                  onClick={() => addToCart(item)}
+                    title="Add to Cart"
+                    className="w-10 h-10 rounded-full bg-white text-[#80B500] hover:bg-[#80B500] hover:text-white flex items-center justify-center shadow-md transition-colors duration-300 cursor-pointer"
+                  >
+                    <FaShoppingCart size={15} />
+                  </button>
+        
+                  <button
+                    title="Add to Wishlist"
+                    className="w-10 h-10 rounded-full bg-[#80B500] text-white hover:bg-[#6a9600] flex items-center justify-center shadow-md transition-colors duration-300 cursor-pointer"
+                  >
+                    <FaRegHeart size={15} />
+                  </button>
+        
+                  <button
+                    title="Quick View"
+                    className="w-10 h-10 rounded-full bg-white text-[#80B500] hover:bg-[#80B500] hover:text-white flex items-center justify-center shadow-md transition-colors duration-300 cursor-pointer"
+                  >
+                    <FaSearchPlus size={15} />
+                  </button>
+            </div>
+        </div>
+        <div className="p-2 flex flex-col text-left gap-y-2">
+          <div className="text-[11px] text-[#647589]">{item.categories}</div>
+          <div className="text-[16px] text-[#232323]">{item.title}</div>
+          <div className="flex items-center gap-x-2">
+            <div className="text-[14px] text-[#283C54]">${item.price}</div>
+            <div className="flex items-center gap-1 text-xs">
+            <FaStar className="text-[#FFB800]" />
+            <FaStar className="text-[#FFB800]" />
+            <FaStar className="text-[#FFB800]" />
+            <FaStar className="text-gray-300" />
+            <FaStar className="text-gray-300" />
+          </div>
+          </div>
+        </div>
+        </div>
+        </Link>
+        
+        ))}
+
+      </div>
+
+      {/* Company logo */}
+      <Image
+      src={company_logo}
+      alt="company_logo"
+      />
     </div>
   );
 }

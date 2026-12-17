@@ -1,6 +1,7 @@
-export const allProducts = [
-   {
-    id: 1,
+// Featured Products
+export const Featured_Products = [
+  {
+    id: "featured-1",
     title: "Carrots Group Scal",
     price: "32.00",
     oldPrice: "46.00",
@@ -8,7 +9,7 @@ export const allProducts = [
     reviews: 24,
   },
   {
-    id: 2,
+    id: "featured-2",
     title: "Red Hot Tomato",
     price: "25.00",
     oldPrice: "46.00",
@@ -16,35 +17,39 @@ export const allProducts = [
     reviews: 24,
   },
   {
-    id: 3,
+    id: "featured-3",
     title: "Brucoli Sliced Mix",
     price: "32.00",
     oldPrice: "46.00",
     discount: "-29%",
     reviews: 24,
-  },{
-    id: 4,
+  },
+  {
+    id: "featured-4",
     title: "Orange Sliced Mix",
     price: "32.00",
     oldPrice: "46.00",
     discount: "-29%",
     reviews: 24,
-  },{
-    id: 5,
+  },
+  {
+    id: "featured-5",
     title: "Sliced Red Apple",
     price: "32.00",
     oldPrice: "46.00",
     discount: "-29%",
     reviews: 24,
-  },{
-    id: 6,
+  },
+  {
+    id: "featured-6",
     title: "Fresh Green Olive",
     price: "32.00",
     oldPrice: "46.00",
     discount: "-29%",
     reviews: 24,
-  },{
-    id: 7,
+  },
+  {
+    id: "featured-7",
     title: "Yellow Orange Mix",
     price: "32.00",
     oldPrice: "46.00",
@@ -52,11 +57,280 @@ export const allProducts = [
     reviews: 24,
   },
   {
-    id: 8,
+    id: "featured-8",
     title: "Fresh Juice pack",
     price: "32.00",
     oldPrice: "46.00",
     discount: "-29%",
     reviews: 24,
   },
+];
+
+export const OurProducts = [
+  {
+    id: "our-1",
+    title: "Juicy Orange Pack",
+    tag: "GARDEN.SAFE.SEED",
+    price: "19.00",
+    categories: ["Food & Drinks", "Dried Foods"],
+    image: null,
+  },
+  {
+    id: "our-2",
+    title: "Olive Oil",
+    tag: "GARDEN.SAFE.SEED",
+    price: "19.00",
+    categories: ["Food & Drinks"],
+    image: null,
+  },
+  {
+    id: "our-3",
+    title: "Seeds Olive Slice",
+    tag: "GARDEN.SAFE.SEED",
+    price: "19.00",
+    categories: ["Food & Drinks", "Vegetables", "Dried Foods"],
+    image: null,
+  },
+  {
+    id: "our-4",
+    title: "Penne Box",
+    tag: "GARDEN.SAFE.SEED",
+    price: "19.00",
+    categories: ["Food & Drinks", "Bread & Cake"],
+    image: null,
+  },
+  {
+    id: "our-5",
+    title: "Coffee Seeds",
+    tag: "GARDEN.SAFE.SEED",
+    price: "19.00",
+    categories: ["Food & Drinks", "Dried Foods"],
+    image: null,
+  },
+  {
+    id: "our-6",
+    title: "Brown Flour",
+    tag: "GARDEN.SAFE.SEED",
+    price: "19.00",
+    categories: ["Food & Drinks", "Bread & Cake", "Vegetables"],
+    image: null,
+  },
+  {
+    id: "our-7",
+    title: "Mashroom",
+    tag: "GARDEN.SAFE.SEED",
+    price: "19.00",
+    categories: ["Food & Drinks", "Vegetables"],
+    image: null,
+  },
+  {
+    id: "our-8",
+    title: "Apples",
+    tag: "GARDEN.SAFE.SEED",
+    price: "19.00",
+    categories: ["Food & Drinks"],
+    image: null,
+  },
+];
+
+export const InitialProducts = {
+  1: [
+    { id: 1, title: "Juicy Orange Pack", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
+    { id: 2, title: "syzygium malacce", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
+    { id: 3, title: "Dried Fruit Mix", price: 19.0, rating: 5, reviewsCount: 24, discount: "-29%", image: null },
+    { id: 4, title: "Brown Apples", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
+    { id: 5, title: "Dried Fruit Mix", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
+    { id: 6, title: "Yellow Banana", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
+    { id: 7, title: "Dragon Fruits", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
+    { id: 8, title: "Yellow papyaa", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
+    { id: 9, title: "Green Vegetables", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
+    { id: 10, title: "Kamranga Moric", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
+    { id: 11, title: "Dragon Fruits", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
+    { id: 12, title: "Fresh Orange", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
+  ],
+  2: [
+    { id: 13, title: "Juicy Orange Pack", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
+    { id: 14, title: "syzygium malacce", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
+    { id: 15, title: "Dried Fruit Mix", price: 19.0, rating: 5, reviewsCount: 24, discount: "-29%", image: null },
+    { id: 16, title: "Brown Apples", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
+    { id: 17, title: "Dried Fruit Mix", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
+    { id: 18, title: "Yellow Banana", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
+    { id: 19, title: "Dragon Fruits", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
+    { id: 20, title: "Yellow papyaa", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
+    { id: 21, title: "Green Vegetables", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
+    { id: 22, title: "Kamranga Moric", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
+    { id: 23, title: "Dragon Fruits", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
+    { id: 24, title: "Fresh Orange", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
+  ],
+  3: [
+    { id: 25, title: "Juicy Orange Pack", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
+    { id: 26, title: "syzygium malacce", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
+    { id: 27, title: "Dried Fruit Mix", price: 19.0, rating: 5, reviewsCount: 24, discount: "-29%", image: null },
+    { id: 28, title: "Brown Apples", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
+    { id: 29, title: "Dried Fruit Mix", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
+    { id: 30, title: "Yellow Banana", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
+    { id: 31, title: "Dragon Fruits", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
+    { id: 32, title: "Yellow papyaa", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
+    { id: 33, title: "Green Vegetables", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
+    { id: 34, title: "Kamranga Moric", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
+    { id: 35, title: "Dragon Fruits", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
+    { id: 36, title: "Fresh Orange", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
+  ],
+};
+
+export const shopListProducts = {
+  1: [
+    {
+      id: "list-1",
+      title: "Dragon Fruit Vietnam",
+      price: 19.0,
+      rating: 5,
+      reviewsCount: 24,
+      category: "Fruits & Vegetables",
+      color: "Red",
+      tag: "Fruits",
+      description:
+        "Freshly harvested organic dragon fruit rich in antioxidants, vitamins, and natural sweetness.",
+      image: null,
+    },
+    {
+      id: "list-2",
+      title: "Fresh Package Juice",
+      price: 15.0,
+      rating: 5,
+      reviewsCount: 19,
+      category: "Beverages",
+      color: "Yellow",
+      tag: "Juice",
+      description:
+        "Cold-pressed pure fruit juice prepared without artificial preservatives or added sugar.",
+      image: null,
+    },
+    {
+      id: "list-3",
+      title: "Fresh Vegetables",
+      price: 12.0,
+      rating: 4,
+      reviewsCount: 16,
+      category: "Fruits & Vegetables",
+      color: "Green",
+      tag: "Organic",
+      description:
+        "Farm-fresh seasonal green vegetables picked daily for crisp texture and nutrients.",
+      image: null,
+    },
+    {
+      id: "list-4",
+      title: "Yellow Appels Juice",
+      price: 18.0,
+      rating: 5,
+      reviewsCount: 22,
+      category: "Dairy & Juice",
+      color: "Yellow",
+      tag: "Healthy",
+      description:
+        "Smooth and refreshing golden apple blend ideal for daily hydration and energy.",
+      image: null,
+    },
+    {
+      id: "list-5",
+      title: "Desi Bedana Group",
+      price: 21.0,
+      rating: 5,
+      reviewsCount: 28,
+      category: "Organic Snacks",
+      color: "Red",
+      tag: "Vegan",
+      description:
+        "Handpicked sweet and tangy pomegranate pack with natural flavor and high nutrition.",
+      image: null,
+    },
+  ],
+  2: [
+    {
+      id: "list-6",
+      title: "Juicy Orange Pack",
+      price: 17.0,
+      rating: 5,
+      reviewsCount: 20,
+      category: "Fruits & Vegetables",
+      color: "Yellow",
+      tag: "Fresh",
+      description:
+        "Sun-ripened oranges packed with vitamin C for fresh snacking and morning juice.",
+      image: null,
+    },
+    {
+      id: "list-7",
+      title: "Green Detox Smoothie",
+      price: 16.0,
+      rating: 4,
+      reviewsCount: 14,
+      category: "Beverages",
+      color: "Green",
+      tag: "Vegan",
+      description:
+        "Balanced blend of leafy greens and citrus notes crafted for a light daily boost.",
+      image: null,
+    },
+    {
+      id: "list-8",
+      title: "Berry Harvest Mix",
+      price: 23.0,
+      rating: 5,
+      reviewsCount: 25,
+      category: "Organic Snacks",
+      color: "Purple",
+      tag: "Healthy",
+      description:
+        "Assorted berries and dried fruit bites great for quick snacks and breakfast bowls.",
+      image: null,
+    },
+  ],
+  3: [
+    {
+      id: "list-9",
+      title: "Pure Mango Nectar",
+      price: 14.0,
+      rating: 5,
+      reviewsCount: 30,
+      category: "Dairy & Juice",
+      color: "Yellow",
+      tag: "Organic",
+      description:
+        "Rich orchard mango nectar with smooth texture and authentic tropical aroma.",
+      image: null,
+    },
+    {
+      id: "list-10",
+      title: "Garden Herb Basket",
+      price: 13.0,
+      rating: 4,
+      reviewsCount: 11,
+      category: "Fruits & Vegetables",
+      color: "Blue",
+      tag: "Organic",
+      description:
+        "Aromatic culinary greens and fresh produce sourced directly from local growers.",
+      image: null,
+    },
+  ],
+};
+
+export const Products = [
+  {id:"Trending-1",categories:"Health & protins", title:"Orange & Tomato", price:32.00, image : null,  },
+  {id:"Trending-2",categories:"Health & protins", title:"Medical Blue Suit", price:32.00, image : null, },
+  {id:"Trending-3",categories:"Health & protins", title:"Guava Fruits Juice", price:32.00, image : null, },
+  {id:"Trending-4",categories:"Health & protins", title:"Fresh papya Piece", price:32.00, image : null, },
+]
+
+const shopProductsList = Object.values(InitialProducts).flat();
+const shopListProductsA = Object.values(shopListProducts).flat();
+
+export const allProducts = [
+  ...OurProducts,
+  ...Featured_Products,
+  ...shopProductsList,
+  ...shopListProductsA,
+  ...Products,
 ];

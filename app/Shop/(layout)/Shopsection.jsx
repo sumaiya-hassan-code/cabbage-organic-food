@@ -4,6 +4,7 @@ import Image from "next/image";
 import Container from "../../(Componant)/Container";
 import Link from "next/link";
 import { useCart } from "../../(Componant)/CartContext";
+import {InitialProducts} from "../../(Componant)/productsData"
 
 import {
   FaStar,
@@ -16,50 +17,6 @@ import {
   FaArrowRight,
 } from "react-icons/fa";
 
-const initialProducts = {
-  1: [
-    { id: 1, title: "Juicy Orange Pack", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
-    { id: 2, title: "syzygium malacce", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
-    { id: 3, title: "Dried Fruit Mix", price: 19.0, rating: 5, reviewsCount: 24, discount: "-29%", image: null },
-    { id: 4, title: "Brown Apples", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
-    { id: 5, title: "Dried Fruit Mix", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
-    { id: 6, title: "Yellow Banana", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
-    { id: 7, title: "Dragon Fruits", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
-    { id: 8, title: "Yellow papyaa", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
-    { id: 9, title: "Green Vegetables", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
-    { id: 10, title: "Kamranga Moric", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
-    { id: 11, title: "Dragon Fruits", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
-    { id: 12, title: "Fresh Orange", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
-  ],
-  2: [
-    { id: 13, title: "Juicy Orange Pack", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
-    { id: 14, title: "syzygium malacce", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
-    { id: 15, title: "Dried Fruit Mix", price: 19.0, rating: 5, reviewsCount: 24, discount: "-29%", image: null },
-    { id: 16, title: "Brown Apples", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
-    { id: 17, title: "Dried Fruit Mix", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
-    { id: 18, title: "Yellow Banana", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
-    { id: 19, title: "Dragon Fruits", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
-    { id: 20, title: "Yellow papyaa", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
-    { id: 21, title: "Green Vegetables", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
-    { id: 22, title: "Kamranga Moric", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
-    { id: 23, title: "Dragon Fruits", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
-    { id: 24, title: "Fresh Orange", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
-  ],
-  3: [
-    { id: 25, title: "Juicy Orange Pack", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
-    { id: 26, title: "syzygium malacce", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
-    { id: 27, title: "Dried Fruit Mix", price: 19.0, rating: 5, reviewsCount: 24, discount: "-29%", image: null },
-    { id: 28, title: "Brown Apples", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
-    { id: 29, title: "Dried Fruit Mix", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
-    { id: 30, title: "Yellow Banana", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
-    { id: 31, title: "Dragon Fruits", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
-    { id: 32, title: "Yellow papyaa", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
-    { id: 33, title: "Green Vegetables", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
-    { id: 34, title: "Kamranga Moric", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
-    { id: 35, title: "Dragon Fruits", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
-    { id: 36, title: "Fresh Orange", price: 19.0, rating: 5, reviewsCount: 24, discount: null, image: null },
-  ],
-};
 
 const ShopSection = () => {
   const [searchQuery, setSearchQuery] = useState("");
@@ -68,7 +25,7 @@ const ShopSection = () => {
   const [viewMode, setViewMode] = useState("grid");
   const [currentPage, setCurrentPage] = useState(1);
 
-  const pageKeys = Object.keys(initialProducts);
+  const pageKeys = Object.keys(InitialProducts);
   const totalPages = pageKeys.length; 
   const safePage = Math.min(Math.max(1, currentPage), totalPages);
 
@@ -76,8 +33,8 @@ const ShopSection = () => {
     const trimmedQuery = searchQuery.trim().toLowerCase();
 
     const sourceList = trimmedQuery
-      ? Object.values(initialProducts).flat()
-      : initialProducts[safePage] || [];
+      ? Object.values(InitialProducts).flat()
+      : InitialProducts[safePage] || [];
 
     const filtered = sourceList.filter((item) =>
       item.title.toLowerCase().includes(trimmedQuery)
@@ -97,7 +54,7 @@ const ShopSection = () => {
   }, [filteredAndSortedProducts, perPage]);
 
 
-  const { addToCart, lastAddedTitle } = useCart();
+  const { addToCart } = useCart();
 
   return (
     <div className="w-full bg-white">
@@ -283,12 +240,15 @@ const ShopSection = () => {
                   </div>
 
                   {/* Title & Price */}
+                  <Link href={`/ProductDetailsView?id=${item.id}`}>
                   <h3 className="text-sm font-semibold text-[#222222] group-hover:text-[#80B500] transition-colors">
                     {item.title}
                   </h3>
                   <p className="text-xs font-bold text-[#222222] mt-1">
                     ${item.price.toFixed(2)}
                   </p>
+                  </Link>
+                  
                 </div>
               </div>
             ))}
