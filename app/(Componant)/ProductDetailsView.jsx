@@ -386,7 +386,7 @@ export default function ProductDetailsView({ product }) {
         <h3 className="text-[48px] font-bold text-[#232323]">Trending Products</h3>
         <p className="text-[16px] text-[#546375]">A highly efficient slip-ring scanner for today&apos;s diagnostic requirements.</p>
       </div>
-      <div className="grid lg:grid-cols-4 sm:grid-cols-1 pb-20 md:grid-cols-2 gap-6 justify-center ga">
+      <div className="grid lg:grid-cols-4 sm:grid-cols-1 pb-20 md:grid-cols-2 gap-6 justify-center">
 
         {Products.map((item) =>(
         <Link key={item.id} href={`/ProductDetailsView?id=${item.id}`}>
@@ -451,6 +451,7 @@ export default function ProductDetailsView({ product }) {
       <Image
       src={company_logo}
       alt="company_logo"
+      className="max-auto w-full"
       />
     </div>
   );

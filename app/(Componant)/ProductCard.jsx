@@ -10,6 +10,7 @@ const ProductCard = ({ product }) => {
   const {addToCart} = useCart();
 
   return (
+    <Link href={`/ProductDetailsView?id=${product.id}`}>
     <div className="group border border-gray-200 rounded-md shadow-xl p-2 hover:border-[#80B500] transition-all duration-300 bg-white overflow-hidden">
       <div className="relative w-full h-[231px] bg-[#E5E5E5] flex items-center justify-center rounded-md overflow-hidden">
         {product.image && (
@@ -82,6 +83,7 @@ const ProductCard = ({ product }) => {
         </div>
       </div>
     </div>
+    </Link>
   );
 };
 

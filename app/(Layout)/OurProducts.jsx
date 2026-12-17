@@ -57,8 +57,8 @@ const OurProducts = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
           {filteredProducts.map((product) => (
-            <div
-              key={product.id}
+            <Link href={`/ProductDetailsView?id=${product.id}`} key={product.id} >
+              <div
               className="group bg-white transition-all duration-300 animate-fadeIn shadow-md"
             >
               <div className="relative h-[250px] bg-[#CCCCCC] flex items-center justify-center overflow-hidden">
@@ -116,6 +116,8 @@ const OurProducts = () => {
                 </p>
               </Link>
             </div>
+            </Link>
+            
           ))}
         </div>
       </Container>

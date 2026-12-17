@@ -160,9 +160,11 @@ const ShopSection = () => {
                 : "grid grid-cols-1 gap-4"
             }
           >
+          
             {visibleProducts.map((item) => (
-              <div
-                key={item.id}
+              <Link key={item.id} href={`/ProductDetailsView?id=${item.id}`}>
+                  <div
+                
                 className={`group ${
                   viewMode === "grid"
                     ? "flex flex-col items-center text-center"
@@ -251,6 +253,8 @@ const ShopSection = () => {
                   
                 </div>
               </div>
+              </Link>
+              
             ))}
           </div>
 
