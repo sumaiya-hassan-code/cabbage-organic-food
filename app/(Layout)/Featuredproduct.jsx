@@ -68,7 +68,7 @@ const Featuredproduct = () => {
   return (
     <div>
       <Container>
-        <div className="flex flex-col text-center mt-50">
+        <div className="flex flex-col text-center mt-10">
           <p className="text-[48px] font-bold text-[#232323]">Featured Products</p>
           <p className="text-[16px] text[#546375]">A highly efficient slip-ring scanner for today&apos;s diagnostic requirements.</p>
         </div>
