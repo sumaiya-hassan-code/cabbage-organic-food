@@ -1,5 +1,5 @@
 :HL["/cabbage-organic-food/_next/static/chunks/361w87mea3yxc.css","style"]
-:HL["/cabbage-organic-food/_next/static/chunks/394jp34n0aj96.css","style"]
+:HL["/cabbage-organic-food/_next/static/chunks/1onppls0toyqq.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":64,"c":"$Q2"}]]
-0:{"b":"pjOs95eJwo4e1RgdW5TFi","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"gKjzI12fJiznT70LKesbn","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
