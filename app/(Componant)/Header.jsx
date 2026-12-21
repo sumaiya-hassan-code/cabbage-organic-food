@@ -207,7 +207,7 @@ const Header = () => {
                   <CustomLink
                     href={item.href}
                     onClick={() => setMobileMenuOpen(false)}
-                    className="block py-1.5 text-[16px] font-bold text-[#222222] hover:text-[#80B500] transition-colors"
+                    className="block py-1.5 text-[16px] font-bold hover:text-[#80B500] transition-colors"
                   >
                     {item.label}
                   </CustomLink>
