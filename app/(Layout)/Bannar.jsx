@@ -52,16 +52,17 @@ const PROMO_CARDS = [
 
 export const Bannar = () => {
   const slides = [
-    { id: 1, img: bannar1, alt: "bannar 1" },
-    { id: 2, img: bannar2, alt: "bannar 2" },
-    { id: 3, img: bannar3, alt: "bannar 3" },
+    { id: 1, img: bannar1, alt: "banner 1" },
+    { id: 2, img: bannar2, alt: "banner 2" },
+    { id: 3, img: bannar3, alt: "banner 3" },
   ];
+
+
 
   return (
     <section className="w-full bg-white pb-10 md:pb-14">
       <Container>
         <div className="relative">
-          {/* Main Slider — keeps original aspect ratio */}
           <Swiper
             spaceBetween={20}
             centeredSlides={true}
@@ -70,6 +71,8 @@ export const Bannar = () => {
               disableOnInteraction: false,
             }}
             pagination={{
+              bulletClass:"swiper-pagination-bullet custom-bullet",
+              bulletActiveClass:"swiper-pagination-bullet-active custom-bullet-active",
               clickable: true,
             }}
             navigation={true}
@@ -78,17 +81,18 @@ export const Bannar = () => {
           >
             {slides.map((slide) => (
               <SwiperSlide key={slide.id}>
+                <Link href={"/Shop"}>
                 <Image
                   src={slide.img}
                   alt={slide.alt}
                   className="w-full h-auto object-contain"
                   priority
                 />
+                </Link>
               </SwiperSlide>
             ))}
           </Swiper>
 
-          {/* 3 Promo Cards — stacked on mobile, overlapping bottom edge on md/lg */}
           <div className="mt-4 md:mt-0 md:relative md:z-20 md:-mt-16 lg:-mt-24 px-0 sm:px-3 lg:px-6">
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4 lg:gap-6">
               {PROMO_CARDS.map((card) => (
@@ -129,3 +133,4 @@ export const Bannar = () => {
     </section>
   );
 };
+

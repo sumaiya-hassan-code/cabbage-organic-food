@@ -1,5 +1,5 @@
 // Featured Products
-export const Featured_Products = [
+export const FeaturedProducts = [
   {
     id: "featured-1",
     title: "Carrots Group Scal",
@@ -329,7 +329,7 @@ const shopListProductsA = Object.values(shopListProducts).flat();
 
 export const allProducts = [
   ...OurProducts,
-  ...Featured_Products,
+  ...FeaturedProducts,
   ...shopProductsList,
   ...shopListProductsA,
   ...Products,

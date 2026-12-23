@@ -1,70 +1,10 @@
 import Container from "../(Componant)/Container"
 import ProductCart from "../(Componant)/ProductCard"
+import {FeaturedProducts as Products } from "../(Componant)/productsData"
 
-const Products = [
-  {
-    id: 1,
-    title: "Carrots Group Scal",
-    price: "32.00",
-    oldPrice: "46.00",
-    discount: "-29%",
-    reviews: 24,
-  },
-  {
-    id: 2,
-    title: "Red Hot Tomato",
-    price: "25.00",
-    oldPrice: "46.00",
-    discount: "-29%",
-    reviews: 24,
-  },
-  {
-    id: 3,
-    title: "Brucoli Sliced Mix",
-    price: "32.00",
-    oldPrice: "46.00",
-    discount: "-29%",
-    reviews: 24,
-  },{
-    id: 4,
-    title: "Orange Sliced Mix",
-    price: "32.00",
-    oldPrice: "46.00",
-    discount: "-29%",
-    reviews: 24,
-  },{
-    id: 5,
-    title: "Sliced Red Apple",
-    price: "32.00",
-    oldPrice: "46.00",
-    discount: "-29%",
-    reviews: 24,
-  },{
-    id: 6,
-    title: "Fresh Green Olive",
-    price: "32.00",
-    oldPrice: "46.00",
-    discount: "-29%",
-    reviews: 24,
-  },{
-    id: 7,
-    title: "Yellow Orange Mix",
-    price: "32.00",
-    oldPrice: "46.00",
-    discount: "-29%",
-    reviews: 24,
-  },
-  {
-    id: 8,
-    title: "Fresh Juice pack",
-    price: "32.00",
-    oldPrice: "46.00",
-    discount: "-29%",
-    reviews: 24,
-  },
-]
 
-const Featuredproduct = () => {
+
+const Featured_product = () => {
   return (
     <div>
       <Container>
@@ -84,4 +24,4 @@ const Featuredproduct = () => {
   )
 }
 
-export default Featuredproduct
+export default Featured_product
