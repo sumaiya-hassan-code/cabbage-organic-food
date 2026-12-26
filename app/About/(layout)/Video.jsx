@@ -5,12 +5,12 @@ import { FaPlay } from "react-icons/fa";
 
 const Video = () => {
 
-    const [playVideo, setPlayVideo] = useState(false);
+const [playVideo, setPlayVideo] = useState(false);
 
 return (
 
 <section className="w-full">
-        <div className="w-full h-72 sm:h-96 md:h-115 bg-[#8E8E8E] relative flex items-center justify-center overflow-hidden">
+        <div className="w-full h-73 sm:h-96 md:h-115 bg-[#8E8E8E] relative flex items-center justify-center overflow-hidden">
           {!playVideo ? (
             <button
               type="button"
